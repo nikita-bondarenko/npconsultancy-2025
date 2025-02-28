@@ -1,0 +1,64 @@
+//*<Base>=======================================================================================================
+
+@use "base/fonts";
+@use "base/animation";
+@use "base/reset";
+@use "base/common";
+@use "base/main-grid";
+
+//*</Base>=====================================================================================================
+
+//*<Components>==================================================================================================
+
+//?==============<UI>==============
+
+@use "components/ui/article-card";
+@use "components/ui/tags";
+@use "components/ui/pagination";
+@use "components/ui/categories";
+@use "components/ui/sort";
+@use "components/ui/input";
+@use "components/ui/search";
+@use "components/ui/tabs";
+@use "components/ui/colored-icon";
+@use "components/ui/section-header";
+@use "components/ui/breadcrumbs";
+@use "components/ui/burger";
+@use "components/ui/menu";
+@use "components/ui/scroll-top";
+@use "components/ui/button";
+@use "components/ui/header";
+@use "components/ui/footer";
+
+//?==============</UI>=============
+
+//?==============<Faqs>============== 
+
+@use 'components/faqs/faqs';
+
+//?==============</Faqs>=============
+
+//?==============<Blog>============== 
+
+@use 'components/blog/blog';
+
+//?==============</Blog>=============
+
+//?==============<Homepage>==============
+
+@use "components/homepage/hero";
+@use "components/homepage/cta";
+@use "components/homepage/advantages";
+@use "components/homepage/pay-comfortably";
+@use "components/homepage/we-fork-for";
+@use "components/homepage/checking-exchangers";
+@use "components/homepage/faqs-block";
+@use "components/homepage/register-button";
+
+//?==============</Homepage>=============
+
+@use "components/marquee-tabs";
+@use "components/cta-sidebar";
+
+
+//*</Components>=================================================================================================

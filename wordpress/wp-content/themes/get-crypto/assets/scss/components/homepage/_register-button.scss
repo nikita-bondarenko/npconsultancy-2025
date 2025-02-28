@@ -1,0 +1,79 @@
+@use "../../base/globals" as *;
+
+.register-button-block {
+    &__button {
+        padding: 54px;
+        font-size: 30px;
+        line-height: 105%;
+        letter-spacing: -0.03em;
+        position: relative;
+        overflow: hidden;
+
+        @media (max-width: 1439px) {
+            padding: 38px;
+            font-size: 32px;
+        }
+
+        @media (max-width: 767px) {
+            padding: 30px;
+            padding-top: 32px;
+            font-size: 18px;
+        }
+
+        &:hover,
+        &:focus,
+        &:active {
+            background: $generalBlackColor;
+        }
+
+        &::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 6px;
+            width: 260px;
+            height: 100%;
+            mix-blend-mode: luminosity;
+            background: url("../images/homepage/register-button/before.png") 0 0 / 100% no-repeat;
+
+            @media (max-width: 1439px) {
+                left: 0;
+                width: 260px;
+                background: url("../images/homepage/register-button/before-tablet.png") 0 0 / 100% no-repeat;
+            }
+
+            @media (max-width: 767px) {
+                width: 96px;
+                background: url("../images/homepage/register-button/before-mobile.png") 0 0 / 100% no-repeat;
+            }
+        }
+
+        &::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 260px;
+            height: 100%;
+            mix-blend-mode: luminosity;
+            background: url("../images/homepage/register-button/after.png") 0 0 / 100% no-repeat;
+
+            @media (max-width: 1439px) {
+                width: 260px;
+
+                background: url("../images/homepage/register-button/after-tablet.png") 0 0 / 100% no-repeat;
+            }
+
+            @media (max-width: 767px) {
+                width: 96px;
+
+                background: url("../images/homepage/register-button/after-mobile.png") 0 0 / 100% no-repeat;
+            }
+        }
+
+        &-text {
+            position: relative;
+            z-index: 1;
+        }
+    }
+}

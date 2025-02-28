@@ -1,0 +1,91 @@
+@use "../../base/globals" as *;
+
+.menu {
+    @media (max-width: 1023px) {
+        padding: 16px 20px 0;
+        position: absolute;
+        top: calc(100% + 1px);
+        left: 0;
+        z-index: -1;
+        opacity: 0;
+        visibility: hidden;
+        width: 100%;
+        background: #fff;
+        transition: all 0.5s ease-in-out 0s;
+    }
+
+    &.is-open {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    &__title {
+        margin-bottom: 12px;
+        font-size: 24px;
+        line-height: 124%;
+        font-weight: 500;
+        line-height: -0.02em;
+
+        @media (min-width: 1023px) {
+            display: none;
+        }
+    }
+
+    &__list {
+        display: flex;
+        align-items: center;
+
+        @media (max-width: 1023px) {
+            flex-direction: column;
+            align-items: stretch;
+        }
+    }
+
+    &__item {
+    }
+
+    &__link {
+        padding: 6px 20px;
+        display: block;
+        width: fit-content;
+        border-radius: 120px;
+
+        @media (max-width: 1023px) {
+            padding: 11px 0 13px;
+        }
+
+        &.is-current {
+            pointer-events: none;
+            background: rgba(35, 38, 47, 0.08);
+            position: relative;
+
+            @media (max-width: 1023px) {
+                background: none;
+                color: $generalHoverColor;
+            }
+
+            &::after {
+                content: "";
+                position: absolute;
+                bottom: 12px;
+                left: 0;
+                width: 100%;
+                height: 1px;
+                background: $generalHoverColor;
+
+                @media (min-width: 1023px) {
+                    display: none;
+                }
+            }
+        }
+
+        &:hover {
+            color: $generalHoverColor;
+        }
+
+        &:focus,
+        &:active {
+            color: $generalHoverColor;
+        }
+    }
+}

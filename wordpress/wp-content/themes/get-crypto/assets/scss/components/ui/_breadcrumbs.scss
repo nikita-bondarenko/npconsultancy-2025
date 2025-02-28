@@ -1,0 +1,46 @@
+@use "../../base/globals" as *;
+
+.breadcrumbs {
+    padding: 12px 0;
+    margin-bottom: 40px;
+
+    @media (max-width: 991px) {
+        margin-bottom: 32px;
+    }
+
+    &__list {
+        display: flex;
+        column-gap: 20px;
+        row-gap: 16px;
+        flex-wrap: wrap;
+    }
+
+    &__item {
+        font-size: 12px;
+        line-height: toProcent(12, 16);
+        font-weight: 400;
+        letter-spacing: normal;
+
+        &:not(:last-child) {
+            position: relative;
+
+            &::after {
+                content: "";
+                position: absolute;
+                top: 50%;
+                left: calc(100% + 2px);
+                transform: translateY(-50%);
+                width: 16px;
+                height: 16px;
+                background: url("../images/icons/breadcrumbs-arrow.svg") 0 0 / 100% 100% no-repeat;
+            }
+        }
+    }
+
+    &__link {
+    }
+
+    &__current {
+        opacity: 0.4;
+    }
+}

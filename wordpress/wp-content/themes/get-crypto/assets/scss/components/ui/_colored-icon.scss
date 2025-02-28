@@ -1,0 +1,46 @@
+@use "../../base/globals" as *;
+
+.colored-icon {
+    padding: 12px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+
+    @media (max-width: 767px) {
+        padding: 8px;
+        width: 36px;
+        height: 36px;
+    }
+
+    &--pink {
+        background: $generalLightPinkColor;
+    }
+
+    &--orange {
+        background: $generalLightOrangeColor;
+    }
+
+    &--sky {
+        background: $generalLightSkyColor;
+    }
+
+    &--white {
+        background: #fff;
+    }
+
+    &--middle-yellow {
+        background: $generalMiddleYellowColor;
+    }
+
+    &--green {
+        background: $generalLightGreenColor;
+    }
+
+    &--purple {
+        background: $generalLightPurpleColor;
+    }
+}

@@ -1,0 +1,28 @@
+services:
+  mysql:
+    image: mysql:5.7          
+    container_name: get-crypto-mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: 5b7de276202ead84
+      MYSQL_DATABASE: get-crypto
+      MYSQL_USER: get-crypto
+      MYSQL_PASSWORD: kiydLZLmhFcf444F
+    volumes:
+      - ./mysql:/var/lib/mysql
+    networks:
+      - traefik_net
+  wordpress:
+    image: wordpress:latest
+    container_name: get-crypto
+    restart: always
+    volumes:
+      - ./wordpress:/var/www/html
+    depends_on:
+      - mysql
+    networks:
+      - traefik_net
+networks:
+  traefik_net:
+    name: "traefik_traefik_net"  # или какое имя у вас реально в Docker
+    external: true

@@ -1,0 +1,73 @@
+@use "../../base/globals" as *;
+
+.categories {
+    @media (max-width: 1279px) {
+        width: calc(100% + 48px);
+    }
+
+    @media (max-width: 769px) {
+        width: calc(100% + 32px);
+    }
+
+    &__list {
+        display: flex;
+        column-gap: 24px;
+        row-gap: 8px;
+        flex-wrap: wrap;
+
+        @media (max-width: 1279px) {
+            padding: 0 24px;
+            margin: 0 -24px;
+            max-width: 100%;
+            overflow: auto;
+            white-space: nowrap;
+            scrollbar-width: none;
+            flex-wrap: nowrap;
+
+            &::-webkit-scrollbar {
+                display: none;
+            }
+        }
+
+        @media (max-width: 767px) {
+            padding: 0 16px;
+            margin: 0 -16px;
+        }
+
+        &--in-blog {
+            @media (max-width: 767px) {
+                padding: 0 24px;
+                margin: 0 -24px;
+            }
+        }
+    }
+
+    &__item {
+    }
+
+    &__category {
+        padding: 16px 0;
+        display: block;
+        font-size: 20px;
+        line-height: toProcent(20, 24);
+        font-weight: 500;
+        letter-spacing: -0.01em;
+        color: $tertiaryTextColor;
+        background: none;
+        transition: all 0.3s ease-in-out 0s;
+
+        &:hover {
+            color: $generalHoverColor;
+        }
+
+        &:focus,
+        &:active {
+            color: $generalFocusColor;
+        }
+
+        &.is-current {
+            color: $generalBlackColor;
+            pointer-events: none;
+        }
+    }
+}

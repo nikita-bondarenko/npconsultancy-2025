@@ -1,0 +1,29 @@
+@use "../../base/globals" as *;
+
+.search {
+    position: relative;
+    color: $tertiaryTextColor;
+
+    &:has(input:focus) {
+        color: $generalBlackColor;
+    }
+
+    &__icon {
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        top: 50%;
+        left: 16px;
+        transform: translateY(-50%);
+        transition: all 0.3s ease-in-out 0s;
+
+        & svg {
+            width: 100%;
+            height: 100%;
+        }
+    }
+
+    &__input {
+        padding-left: 44px;
+    }
+}

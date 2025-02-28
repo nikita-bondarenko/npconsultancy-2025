@@ -1,0 +1,51 @@
+@use "../../base/globals" as *;
+
+.crypto-button {
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: $generalBlackColor;
+    border: none;
+    border-radius: 120px;
+    color: #fff;
+    text-align: center;
+
+    @media (max-width: 479px) {
+        width: 100%;
+    }
+
+    &:hover {
+        background: $generalHoverColor;
+        color: #fff;
+    }
+
+    &:focus,
+    &:active {
+        background: $generalFocusColor;
+        color: #fff;
+    }
+
+    &--gray {
+        background: $generalBgGrayColor;
+        color: $generalBlackColor;
+    }
+
+    &--white {
+        background: #fff;
+        color: $generalBlackColor;
+    }
+
+    &--big {
+        padding: 20px 40px;
+
+        @media (min-width: 767px) {
+            font-size: 20px;
+            line-height: toProcent(20, 24);
+        }
+
+        @media (max-width: 767px) {
+            padding: 16px 32px;
+        }
+    }
+}

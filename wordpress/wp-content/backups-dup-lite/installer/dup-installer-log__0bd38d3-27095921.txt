@@ -1,0 +1,1093 @@
+********************************************************************************
+* DUPLICATOR LITE: Install-Log
+* STEP-0 START @ 01:30:13
+* NOTICE: Do NOT post to public sites or forums!!
+********************************************************************************
+PACKAGE INFO________ ORIGINAL SERVER                        |CURRENT SERVER
+OS__________________: Darwin                                |Linux
+PHP VERSION_________: 8.2.0                                 |8.2.27
+********************************************************************************
+CURRENT SERVER INFO
+PHP_________________: 8.2.27 | SAPI: apache2handler
+PHP MEMORY__________: 4294967296 | SUHOSIN: disabled
+ARCHITECTURE________: 64-bit
+SERVER______________: Apache/2.4.62 (Debian)
+DOC ROOT____________: "/var/www/html"
+REQUEST URL_________: "https://get-crypto-preview.b-art-it.ru"
+********************************************************************************
+OVERWRITE PARAMS
+ *** FROM PACKAGE
+PARAM SET KEY[blogname]
+********************************************************************************
+MAINTENANCE MODE DISABLE
+INSTALLER INFO
+
+TEMPLATE____________: "base"
+SECURE MODE_________: "none"
+URL PLUGINS_________: http://get-crypto/wp-content/plugins
+VALIDATE ON START___: "normal"
+PATH_NEW____________: "/var/www/html"
+URL_NEW_____________: "https://get-crypto-preview.b-art-it.ru"
+********************************************************************************
+ARCHIVE INFO
+
+ARCHIVE NAME________: "/var/www/html/20250227_getcrypto_[HASH]_20250227095921_archive.zip"
+ARCHIVE SIZE________: 48.73MB
+CREATED_____________: 2025-02-27 09:59:21
+WP VERSION__________: 6.7.2
+DUP VERSION_________: 1.5.11.2
+LICENSE_____________: Free version
+DB VERSION__________: 5.7.39
+DB FILE SIZE________: 4.41MB
+DB TABLES___________: 33
+DB ROWS_____________: 1043
+URL HOME____________: http://get-crypto
+URL CORE____________: http://get-crypto
+URL CONTENT_________: http://get-crypto/wp-content
+URL UPLOAD__________: http://get-crypto/wp-content/uploads
+URL PLUGINS_________: http://get-crypto/wp-content/plugins
+URL MU PLUGINS______: http://get-crypto/wp-content/mu-plugins
+URL THEMES__________: http://get-crypto/wp-content/themes
+PATH HOME___________: /Applications/MAMP/htdocs/get-crypto
+PATH ABS____________: /Applications/MAMP/htdocs/get-crypto
+PATH WPCONFIG_______: /Applications/MAMP/htdocs/get-crypto
+PATH WPCONTENT______: /Applications/MAMP/htdocs/get-crypto/wp-content
+PATH UPLOADS________: /Applications/MAMP/htdocs/get-crypto/wp-content/uploads
+PATH PLUGINS________: /Applications/MAMP/htdocs/get-crypto/wp-content/plugins
+PATH MUPLUGINS______: /Applications/MAMP/htdocs/get-crypto/wp-content/mu-plugins
+PATH THEMES_________: /Applications/MAMP/htdocs/get-crypto/wp-content/themes
+
+SUBSITES
+SUBSITE [ID:   1] "get-crypto/"
+
+PLUGINS
+PLUGIN [SLUG:advanced-custom-fields-pro/acf.php                ][ON:true ]  Advanced Custom Fields PRO
+PLUGIN [SLUG:taxonomy-terms-order/taxonomy-terms-order.php     ][ON:true ]  Category Order and Taxonomy Terms Order
+PLUGIN [SLUG:cyr2lat/cyr-to-lat.php                            ][ON:true ]  Cyr-To-Lat
+PLUGIN [SLUG:disable-comments/disable-comments.php             ][ON:true ]  Disable Comments
+PLUGIN [SLUG:duplicator/duplicator.php                         ][ON:true ]  Duplicator
+PLUGIN [SLUG:post-types-order/post-types-order.php             ][ON:true ]  Post Types Order
+PLUGIN [SLUG:seo-by-rank-math/rank-math.php                    ][ON:true ]  Rank Math SEO
+PLUGIN [SLUG:better-wp-security/better-wp-security.php         ][ON:true ]  Solid Security Basic
+PLUGIN [SLUG:svg-support/svg-support.php                       ][ON:true ]  SVG Support
+
+********************************************************************************
+[PHP ERR][E_NOTICE] MSG:ob_end_clean(): Failed to delete buffer. No buffer to delete [CODE:8|FILE:/var/www/html/dup-installer/main.installer.php|LINE:88]
+LOG-TIME[/var/www/html/dup-installer/ctrls/ctrl.base.php:227][DELTA:   0.07100]  MESSAGE:END RENDER PAGE
+LOG-TIME[/var/www/html/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [sparam_s1] START
+DATABASE CONNECTION EXCEPTION ERROR: Access denied for user ''@'172.19.0.10' (using password: NO)
+
+INSTALLER ERROR:
+Unable to connect with the following parameters:
+HOST: "mysql"
+DBUSER: ""
+DATABASE: NULL
+MESSAGE: Error: Access denied for user ''@'172.19.0.10' (using password: NO)
+
+MAINTENANCE MODE DISABLE
+
+DATABASE CHECK CHARSET EXCEPTION:  Unable to connect with the following parameters:<br/>HOST: "mysql"
+DBUSER: ""
+DATABASE: NULL
+MESSAGE: Error: Access denied for user ''@'172.19.0.10' (using password: NO)
+	FILE:/var/www/html/dup-installer/src/Utils/Log/Log.php[401]
+	TRACE:
+#0 /var/www/html/dup-installer/classes/database/class.db.functions.php(134): Duplicator\Installer\Utils\Log\Log::error('Unable to conne...')
+#1 /var/www/html/dup-installer/classes/validation/class.validation.database.service.php(71): DUPX_DB_Functions->dbConnection(Array)
+#2 /var/www/html/dup-installer/classes/validation/class.validation.database.service.php(725): DUPX_Validation_database_service->getDbConnection()
+#3 /var/www/html/dup-installer/ctrls/classes/class.ctrl.params.php(274): DUPX_Validation_database_service->caseSensitiveTablesValue()
+#4 /var/www/html/dup-installer/ctrls/classes/class.ctrl.params.php(147): DUPX_Ctrl_Params::setParamsDatabase()
+#5 /var/www/html/dup-installer/ctrls/classes/class.ctrl.ajax.php(183): DUPX_Ctrl_Params::setParamsStep1()
+#6 /var/www/html/dup-installer/ctrls/classes/class.ctrl.ajax.php(95): DUPX_Ctrl_ajax::actions('sparam_s1')
+#7 /var/www/html/dup-installer/main.installer.php(60): DUPX_Ctrl_ajax::controller()
+#8 {main}
+
+AJAX ACTION [sparam_s1] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/html/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+STEP ACTION: "on-validate"
+[PHP ERR][E_NOTICE] MSG:ob_end_clean(): Failed to delete buffer. No buffer to delete [CODE:8|FILE:/var/www/html/dup-installer/main.installer.php|LINE:88]
+LOG-TIME[/var/www/html/dup-installer/ctrls/ctrl.base.php:227][DELTA:   0.02945]  MESSAGE:END RENDER PAGE
+LOG-TIME[/var/www/html/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [validate] START
+START TEST "Archive Check" [CLASS: DUPX_Validation_test_archive_check]
+LOG-TIME[DELTA:   0.00004]  MESSAGE:TEST "Archive Check" RESULT: passed
+
+START TEST "Duplicator importer version" [CLASS: DUPX_Validation_test_importer_version]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Duplicator importer version" RESULT: skip
+
+START TEST "Overwrite Install" [CLASS: DUPX_Validation_test_owrinstall]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Overwrite Install" RESULT: soft warning
+
+START TEST "Recovery Point" [CLASS: DUPX_Validation_test_recovery]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Recovery Point" RESULT: skip
+
+START TEST "Package is Importable" [CLASS: DUPX_Validation_test_importable]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Package is Importable" RESULT: skip
+
+START TEST "REST API test" [CLASS: DUPX_Validation_test_rest_api]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "REST API test" RESULT: skip
+
+START TEST "Manual extraction detected" [CLASS: DUPX_Validation_test_manual_extraction]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Manual extraction detected" RESULT: good
+
+START TEST "Database Only" [CLASS: DUPX_Validation_test_dbonly_iswordpress]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Database Only" RESULT: skip
+
+START TEST "Package Age" [CLASS: DUPX_Validation_test_package_age]
+LOG-TIME[DELTA:   0.00004]  MESSAGE:TEST "Package Age" RESULT: good
+
+START TEST "Package Size" [CLASS: DUPX_Validation_test_package_size]
+LOG-TIME[DELTA:   0.00002]  MESSAGE:TEST "Package Size" RESULT: good
+
+START TEST "Replace PATHs in database" [CLASS: DUPX_Validation_test_replace_paths]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Replace PATHs in database" RESULT: skip
+
+START TEST "Managed hosting supported" [CLASS: DUPX_Validation_test_managed_supported]
+LOG-TIME[DELTA:   0.00003]  MESSAGE:TEST "Managed hosting supported" RESULT: skip
+
+START TEST "Siteground" [CLASS: DUPX_Validation_test_siteground]
+LOG-TIME[DELTA:   0.00014]  MESSAGE:TEST "Siteground" RESULT: skip
+
+START TEST "Addon Sites" [CLASS: DUPX_Validation_test_addon_sites]
+--------------------------------------
+PATHS MAPPING : "/var/www/html"
+--------------------------------------
+LOG-TIME[DELTA:   0.04099]  MESSAGE:TEST "Addon Sites" RESULT: good
+
+START TEST "Wordfence" [CLASS: DUPX_Validation_test_wordfence]
+LOG-TIME[DELTA:   0.00025]  MESSAGE:TEST "Wordfence" RESULT: good
+
+START TEST "Table prefix of managed hosting" [CLASS: DUPX_Validation_test_managed_tprefix]
+LOG-TIME[DELTA:   0.00003]  MESSAGE:TEST "Table prefix of managed hosting" RESULT: skip
+
+START TEST "PHP Version Mismatch" [CLASS: DUPX_Validation_test_php_version]
+LOG-TIME[DELTA:   0.00002]  MESSAGE:TEST "PHP Version Mismatch" RESULT: good
+
+START TEST "PHP Open Base" [CLASS: DUPX_Validation_test_open_basedir]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "PHP Open Base" RESULT: good
+
+START TEST "PHP Memory Limit" [CLASS: DUPX_Validation_test_memory_limit]
+LOG-TIME[DELTA:   0.00002]  MESSAGE:TEST "PHP Memory Limit" RESULT: good
+
+START TEST "PHP Extensions" [CLASS: DUPX_Validation_test_extensions]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "PHP Extensions" RESULT: good
+
+START TEST "PHP Mysqli" [CLASS: DUPX_Validation_test_mysql_connect]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "PHP Mysqli" RESULT: passed
+
+START TEST "PHP Tokenizer" [CLASS: DUPX_Validation_test_tokenizer]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "PHP Tokenizer" RESULT: passed
+
+START TEST "PHP Timeout" [CLASS: DUPX_Validation_test_timeout]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "PHP Timeout" RESULT: good
+
+START TEST "Disk Space" [CLASS: DUPX_Validation_test_disk_space]
+LOG-TIME[DELTA:   0.00534]  MESSAGE:TEST "Disk Space" RESULT: good
+
+START TEST "Permissions: General" [CLASS: DUPX_Validation_test_iswritable]
+LOG-TIME[DELTA:   0.00944]  MESSAGE:TEST "Permissions: General" RESULT: passed
+
+START TEST "Permissions: Configs Files " [CLASS: DUPX_Validation_test_iswritable_configs]
+LOG-TIME[DELTA:   0.00007]  MESSAGE:TEST "Permissions: Configs Files " RESULT: passed
+
+START TEST "Host Name" [CLASS: DUPX_Validation_test_db_host_name]
+LOG-TIME[DELTA:   0.00003]  MESSAGE:TEST "Host Name" RESULT: passed
+
+START TEST "Host Connection" [CLASS: DUPX_Validation_test_db_connection]
+DATABASE CONNECTION EXCEPTION ERROR: Access denied for user ''@'172.19.0.10' (using password: NO)
+
+INSTALLER ERROR:
+Unable to connect with the following parameters:
+HOST: "mysql"
+DBUSER: ""
+DATABASE: NULL
+MESSAGE: Error: Access denied for user ''@'172.19.0.10' (using password: NO)
+
+MAINTENANCE MODE DISABLE
+
+      TEST "Host Connection" EXCEPTION: Unable to connect with the following parameters:<br/>HOST: "mysql"
+DBUSER: ""
+DATABASE: NULL
+MESSAGE: Error: Access denied for user ''@'172.19.0.10' (using password: NO)
+	FILE:/var/www/html/dup-installer/src/Utils/Log/Log.php[401]
+	TRACE:
+#0 /var/www/html/dup-installer/classes/database/class.db.functions.php(134): Duplicator\Installer\Utils\Log\Log::error('Unable to conne...')
+#1 /var/www/html/dup-installer/classes/validation/class.validation.database.service.php(71): DUPX_DB_Functions->dbConnection(Array)
+#2 /var/www/html/dup-installer/classes/validation/database-tests/class.validation.test.db.connection.php(26): DUPX_Validation_database_service->getDbConnection()
+#3 /var/www/html/dup-installer/classes/validation/class.validation.abstract.item.php(46): DUPX_Validation_test_db_connection->runTest()
+#4 /var/www/html/dup-installer/classes/validation/class.validation.manager.php(232): DUPX_Validation_abstract_item->test(true)
+#5 /var/www/html/dup-installer/classes/validation/class.validation.manager.php(205): DUPX_Validation_manager->runTests()
+#6 /var/www/html/dup-installer/ctrls/classes/class.ctrl.ajax.php(173): DUPX_Validation_manager->getValidateData()
+#7 /var/www/html/dup-installer/ctrls/classes/class.ctrl.ajax.php(95): DUPX_Ctrl_ajax::actions('validate')
+#8 /var/www/html/dup-installer/main.installer.php(60): DUPX_Ctrl_ajax::controller()
+#9 {main}
+
+LOG-TIME[DELTA:   0.00152]  MESSAGE:TEST "Host Connection" RESULT: failed
+
+START TEST "Database Version" [CLASS: DUPX_Validation_test_db_version]
+LOG-TIME[DELTA:   0.00002]  MESSAGE:TEST "Database Version" RESULT: skip
+
+START TEST "Create New Database" [CLASS: DUPX_Validation_test_db_create]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Create New Database" RESULT: skip
+
+START TEST "Database Engine Support" [CLASS: DUPX_Validation_test_db_supported_engine]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Database Engine Support" RESULT: skip
+
+START TEST "Database GTID Mode" [CLASS: DUPX_Validation_test_db_gtid_mode]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Database GTID Mode" RESULT: skip
+
+START TEST "Privileges: User Visibility" [CLASS: DUPX_Validation_test_db_visibility]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Privileges: User Visibility" RESULT: skip
+
+START TEST "Manual Table Check" [CLASS: DUPX_Validation_test_db_manual_tabels_count]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Manual Table Check" RESULT: skip
+
+START TEST "Multiple WordPress Installs" [CLASS: DUPX_Validation_test_db_multiple_wp_installs]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Multiple WordPress Installs" RESULT: skip
+
+START TEST "Privileges: User Resources" [CLASS: DUPX_Validation_test_db_user_resources]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Privileges: User Resources" RESULT: skip
+
+START TEST "Privileges: User Table Access" [CLASS: DUPX_Validation_test_db_user_perms]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Privileges: User Table Access" RESULT: skip
+
+START TEST "Privileges: 'Show Variables' Query" [CLASS: DUPX_Validation_test_db_custom_queries]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Privileges: 'Show Variables' Query" RESULT: skip
+
+START TEST "Source Database Triggers" [CLASS: DUPX_Validation_test_db_triggers]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Source Database Triggers" RESULT: skip
+
+START TEST "Character Set and Collation Support" [CLASS: DUPX_Validation_test_db_supported_default_charset]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Character Set and Collation Support" RESULT: skip
+
+START TEST "Character Set and  Collation Capability" [CLASS: DUPX_Validation_test_db_supported_charset]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Character Set and  Collation Capability" RESULT: skip
+
+START TEST "Tables Case Sensitivity" [CLASS: DUPX_Validation_test_db_case_sensitive_tables]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Tables Case Sensitivity" RESULT: skip
+
+START TEST "Tables Flagged for Removal or Backup" [CLASS: DUPX_Validation_test_db_affected_tables]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Tables Flagged for Removal or Backup" RESULT: skip
+
+START TEST "Prefix too long" [CLASS: DUPX_Validation_test_db_prefix_too_long]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Prefix too long" RESULT: skip
+
+START TEST "Database cleanup" [CLASS: DUPX_Validation_test_db_cleanup]
+LOG-TIME[DELTA:   0.00001]  MESSAGE:TEST "Database cleanup" RESULT: skip
+
+AJAX ACTION [validate] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/html/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [sparam_s1] START
+[PHP ERR][E_DEPRECATED] MSG:mysqli_real_escape_string(): Passing null to parameter #2 ($string) of type string is deprecated [CODE:8192|FILE:/var/www/html/dup-installer/classes/database/class.db.functions.php|LINE:498]
+DB QUERY [ERROR][/var/www/html/dup-installer/classes/database/class.db.php:645] MSG: Incorrect database name ''
+	SQL: SHOW TABLES FROM `` WHERE `Tables_in_` IN ('wp_users','wp_usermeta')
+TRACE[1] CLASS___: DUPX_DB::mysqli_query      FILE: /var/www/html/dup-installer/classes/database/class.db.functions.php[506]
+TRACE[2] CLASS___: DUPX_DB_Functions->tablesExist FILE: /var/www/html/dup-installer/classes/class.installer.state.php[362]
+TRACE[3] CLASS___: DUPX_InstallerState->getAdminUsersOnOverwriteDatabase FILE: /var/www/html/dup-installer/classes/class.installer.state.php[118]
+TRACE[4] CLASS___: DUPX_InstallerState->checkState FILE: /var/www/html/dup-installer/ctrls/classes/class.ctrl.params.php[173]
+TRACE[5] CLASS___: DUPX_Ctrl_Params::setParamsStep1 FILE: /var/www/html/dup-installer/ctrls/classes/class.ctrl.ajax.php[183]
+TRACE[6] CLASS___: DUPX_Ctrl_ajax::actions    FILE: /var/www/html/dup-installer/ctrls/classes/class.ctrl.ajax.php[95]
+TRACE[7] CLASS___: DUPX_Ctrl_ajax::controller FILE: /var/www/html/dup-installer/main.installer.php[60]
+
+GET USERS ON CURRENT DATABASE FAILED. Users tables doesn't exist, continue with orverwrite installation but with option keep users disabled
+
+AJAX ACTION [sparam_s1] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/html/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+STEP ACTION: "on-validate"
+[PHP ERR][E_NOTICE] MSG:ob_end_clean(): Failed to delete buffer. No buffer to delete [CODE:8|FILE:/var/www/html/dup-installer/main.installer.php|LINE:88]
+LOG-TIME[/var/www/html/dup-installer/ctrls/ctrl.base.php:227][DELTA:   0.03445]  MESSAGE:END RENDER PAGE
+LOG-TIME[/var/www/html/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [validate] START
+START TEST "Archive Check" [CLASS: DUPX_Validation_test_archive_check]
+LOG-TIME[DELTA:   0.00011]  MESSAGE:TEST "Archive Check" RESULT: passed
+
+START TEST "Duplicator importer version" [CLASS: DUPX_Validation_test_importer_version]
+LOG-TIME[DELTA:   0.00008]  MESSAGE:TEST "Duplicator importer version" RESULT: skip
+
+START TEST "Overwrite Install" [CLASS: DUPX_Validation_test_owrinstall]
+LOG-TIME[DELTA:   0.00007]  MESSAGE:TEST "Overwrite Install" RESULT: soft warning
+
+START TEST "Recovery Point" [CLASS: DUPX_Validation_test_recovery]
+LOG-TIME[DELTA:   0.00006]  MESSAGE:TEST "Recovery Point" RESULT: skip
+
+START TEST "Package is Importable" [CLASS: DUPX_Validation_test_importable]
+LOG-TIME[DELTA:   0.00006]  MESSAGE:TEST "Package is Importable" RESULT: skip
+
+START TEST "REST API test" [CLASS: DUPX_Validation_test_rest_api]
+LOG-TIME[DELTA:   0.00008]  MESSAGE:TEST "REST API test" RESULT: skip
+
+START TEST "Manual extraction detected" [CLASS: DUPX_Validation_test_manual_extraction]
+LOG-TIME[DELTA:   0.00006]  MESSAGE:TEST "Manual extraction detected" RESULT: good
+
+START TEST "Database Only" [CLASS: DUPX_Validation_test_dbonly_iswordpress]
+LOG-TIME[DELTA:   0.00006]  MESSAGE:TEST "Database Only" RESULT: skip
+
+START TEST "Package Age" [CLASS: DUPX_Validation_test_package_age]
+LOG-TIME[DELTA:   0.00008]  MESSAGE:TEST "Package Age" RESULT: good
+
+START TEST "Package Size" [CLASS: DUPX_Validation_test_package_size]
+LOG-TIME[DELTA:   0.00009]  MESSAGE:TEST "Package Size" RESULT: good
+
+START TEST "Replace PATHs in database" [CLASS: DUPX_Validation_test_replace_paths]
+LOG-TIME[DELTA:   0.00007]  MESSAGE:TEST "Replace PATHs in database" RESULT: skip
+
+START TEST "Managed hosting supported" [CLASS: DUPX_Validation_test_managed_supported]
+LOG-TIME[DELTA:   0.00010]  MESSAGE:TEST "Managed hosting supported" RESULT: skip
+
+START TEST "Siteground" [CLASS: DUPX_Validation_test_siteground]
+LOG-TIME[DELTA:   0.00020]  MESSAGE:TEST "Siteground" RESULT: skip
+
+START TEST "Addon Sites" [CLASS: DUPX_Validation_test_addon_sites]
+--------------------------------------
+PATHS MAPPING : "/var/www/html"
+--------------------------------------
+LOG-TIME[DELTA:   0.03840]  MESSAGE:TEST "Addon Sites" RESULT: good
+
+START TEST "Wordfence" [CLASS: DUPX_Validation_test_wordfence]
+LOG-TIME[DELTA:   0.00016]  MESSAGE:TEST "Wordfence" RESULT: good
+
+START TEST "Table prefix of managed hosting" [CLASS: DUPX_Validation_test_managed_tprefix]
+LOG-TIME[DELTA:   0.00009]  MESSAGE:TEST "Table prefix of managed hosting" RESULT: skip
+
+START TEST "PHP Version Mismatch" [CLASS: DUPX_Validation_test_php_version]
+LOG-TIME[DELTA:   0.00008]  MESSAGE:TEST "PHP Version Mismatch" RESULT: good
+
+START TEST "PHP Open Base" [CLASS: DUPX_Validation_test_open_basedir]
+LOG-TIME[DELTA:   0.00007]  MESSAGE:TEST "PHP Open Base" RESULT: good
+
+START TEST "PHP Memory Limit" [CLASS: DUPX_Validation_test_memory_limit]
+LOG-TIME[DELTA:   0.00008]  MESSAGE:TEST "PHP Memory Limit" RESULT: good
+
+START TEST "PHP Extensions" [CLASS: DUPX_Validation_test_extensions]
+LOG-TIME[DELTA:   0.00007]  MESSAGE:TEST "PHP Extensions" RESULT: good
+
+START TEST "PHP Mysqli" [CLASS: DUPX_Validation_test_mysql_connect]
+LOG-TIME[DELTA:   0.00008]  MESSAGE:TEST "PHP Mysqli" RESULT: passed
+
+START TEST "PHP Tokenizer" [CLASS: DUPX_Validation_test_tokenizer]
+LOG-TIME[DELTA:   0.00006]  MESSAGE:TEST "PHP Tokenizer" RESULT: passed
+
+START TEST "PHP Timeout" [CLASS: DUPX_Validation_test_timeout]
+LOG-TIME[DELTA:   0.00007]  MESSAGE:TEST "PHP Timeout" RESULT: good
+
+START TEST "Disk Space" [CLASS: DUPX_Validation_test_disk_space]
+LOG-TIME[DELTA:   0.00525]  MESSAGE:TEST "Disk Space" RESULT: good
+
+START TEST "Permissions: General" [CLASS: DUPX_Validation_test_iswritable]
+LOG-TIME[DELTA:   0.00975]  MESSAGE:TEST "Permissions: General" RESULT: passed
+
+START TEST "Permissions: Configs Files " [CLASS: DUPX_Validation_test_iswritable_configs]
+LOG-TIME[DELTA:   0.00014]  MESSAGE:TEST "Permissions: Configs Files " RESULT: passed
+
+START TEST "Host Name" [CLASS: DUPX_Validation_test_db_host_name]
+LOG-TIME[DELTA:   0.00010]  MESSAGE:TEST "Host Name" RESULT: passed
+
+START TEST "Host Connection" [CLASS: DUPX_Validation_test_db_connection]
+LOG-TIME[DELTA:   0.00123]  MESSAGE:TEST "Host Connection" RESULT: passed
+
+START TEST "Database Version" [CLASS: DUPX_Validation_test_db_version]
+LOG-TIME[DELTA:   0.00334]  MESSAGE:TEST "Database Version" RESULT: passed
+
+START TEST "Create New Database" [CLASS: DUPX_Validation_test_db_create]
+LOG-TIME[DELTA:   0.00009]  MESSAGE:TEST "Create New Database" RESULT: skip
+
+START TEST "Database Engine Support" [CLASS: DUPX_Validation_test_db_supported_engine]
+LOG-TIME[DELTA:   0.00031]  MESSAGE:TEST "Database Engine Support" RESULT: passed
+
+START TEST "Database GTID Mode" [CLASS: DUPX_Validation_test_db_gtid_mode]
+LOG-TIME[DELTA:   0.00017]  MESSAGE:TEST "Database GTID Mode" RESULT: passed
+
+START TEST "Privileges: User Visibility" [CLASS: DUPX_Validation_test_db_visibility]
+LOG-TIME[DELTA:   0.00014]  MESSAGE:TEST "Privileges: User Visibility" RESULT: passed
+
+START TEST "Manual Table Check" [CLASS: DUPX_Validation_test_db_manual_tabels_count]
+LOG-TIME[DELTA:   0.00008]  MESSAGE:TEST "Manual Table Check" RESULT: skip
+
+START TEST "Multiple WordPress Installs" [CLASS: DUPX_Validation_test_db_multiple_wp_installs]
+LOG-TIME[DELTA:   0.00056]  MESSAGE:TEST "Multiple WordPress Installs" RESULT: passed
+
+START TEST "Privileges: User Resources" [CLASS: DUPX_Validation_test_db_user_resources]
+DB QUERY [ERROR][/var/www/html/dup-installer/classes/database/class.db.php:645] MSG: SELECT command denied to user 'get-crypto'@'172.19.0.10' for table 'user'
+	SQL: SELECT max_questions, max_updates, max_connections FROM mysql.user WHERE user = 'get-crypto' AND host = 'mysql'
+TRACE[1] CLASS___: DUPX_DB::mysqli_query      FILE: /var/www/html/dup-installer/classes/validation/class.validation.database.service.php[763]
+TRACE[2] CLASS___: DUPX_Validation_database_service->getUserResources FILE: /var/www/html/dup-installer/classes/validation/database-tests/class.validation.test.db.user.resources.php[28]
+TRACE[3] CLASS___: DUPX_Validation_test_db_user_resources->runTest FILE: /var/www/html/dup-installer/classes/validation/class.validation.abstract.item.php[46]
+TRACE[4] CLASS___: DUPX_Validation_abstract_item->test FILE: /var/www/html/dup-installer/classes/validation/class.validation.manager.php[232]
+TRACE[5] CLASS___: DUPX_Validation_manager->runTests FILE: /var/www/html/dup-installer/classes/validation/class.validation.manager.php[205]
+TRACE[6] CLASS___: DUPX_Validation_manager->getValidateData FILE: /var/www/html/dup-installer/ctrls/classes/class.ctrl.ajax.php[173]
+TRACE[7] CLASS___: DUPX_Ctrl_ajax::actions    FILE: /var/www/html/dup-installer/ctrls/classes/class.ctrl.ajax.php[95]
+TRACE[8] CLASS___: DUPX_Ctrl_ajax::controller FILE: /var/www/html/dup-installer/main.installer.php[60]
+
+LOG-TIME[DELTA:   0.00038]  MESSAGE:TEST "Privileges: User Resources" RESULT: passed
+
+START TEST "Privileges: User Table Access" [CLASS: DUPX_Validation_test_db_user_perms]
+LOG-TIME[DELTA:   0.05554]  MESSAGE:TEST "Privileges: User Table Access" RESULT: passed
+
+START TEST "Privileges: 'Show Variables' Query" [CLASS: DUPX_Validation_test_db_custom_queries]
+LOG-TIME[DELTA:   0.00180]  MESSAGE:TEST "Privileges: 'Show Variables' Query" RESULT: passed
+
+START TEST "Source Database Triggers" [CLASS: DUPX_Validation_test_db_triggers]
+LOG-TIME[DELTA:   0.00008]  MESSAGE:TEST "Source Database Triggers" RESULT: passed
+
+START TEST "Character Set and Collation Support" [CLASS: DUPX_Validation_test_db_supported_default_charset]
+LOG-TIME[DELTA:   0.00070]  MESSAGE:TEST "Character Set and Collation Support" RESULT: passed
+
+START TEST "Character Set and  Collation Capability" [CLASS: DUPX_Validation_test_db_supported_charset]
+LOG-TIME[DELTA:   0.00011]  MESSAGE:TEST "Character Set and  Collation Capability" RESULT: passed
+
+START TEST "Tables Case Sensitivity" [CLASS: DUPX_Validation_test_db_case_sensitive_tables]
+LOG-TIME[DELTA:   0.00007]  MESSAGE:TEST "Tables Case Sensitivity" RESULT: skip
+
+START TEST "Tables Flagged for Removal or Backup" [CLASS: DUPX_Validation_test_db_affected_tables]
+LOG-TIME[DELTA:   0.00049]  MESSAGE:TEST "Tables Flagged for Removal or Backup" RESULT: soft warning
+
+START TEST "Prefix too long" [CLASS: DUPX_Validation_test_db_prefix_too_long]
+LOG-TIME[DELTA:   0.00012]  MESSAGE:TEST "Prefix too long" RESULT: passed
+
+START TEST "Database cleanup" [CLASS: DUPX_Validation_test_db_cleanup]
+LOG-TIME[DELTA:   0.00007]  MESSAGE:TEST "Database cleanup" RESULT: skip
+
+
+CTRL PARAMS AFTER VALIDATION
+AJAX ACTION [validate] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/html/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [proceed_confirm_dialog] START
+AJAX ACTION [proceed_confirm_dialog] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/html/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [sparam_s1] START
+[PHP ERR][E_DEPRECATED] MSG:mysqli_real_escape_string(): Passing null to parameter #2 ($string) of type string is deprecated [CODE:8192|FILE:/var/www/html/dup-installer/classes/database/class.db.functions.php|LINE:498]
+DB QUERY [ERROR][/var/www/html/dup-installer/classes/database/class.db.php:645] MSG: Incorrect database name ''
+	SQL: SHOW TABLES FROM `` WHERE `Tables_in_` IN ('wp_users','wp_usermeta')
+TRACE[1] CLASS___: DUPX_DB::mysqli_query      FILE: /var/www/html/dup-installer/classes/database/class.db.functions.php[506]
+TRACE[2] CLASS___: DUPX_DB_Functions->tablesExist FILE: /var/www/html/dup-installer/classes/class.installer.state.php[362]
+TRACE[3] CLASS___: DUPX_InstallerState->getAdminUsersOnOverwriteDatabase FILE: /var/www/html/dup-installer/classes/class.installer.state.php[118]
+TRACE[4] CLASS___: DUPX_InstallerState->checkState FILE: /var/www/html/dup-installer/ctrls/classes/class.ctrl.params.php[173]
+TRACE[5] CLASS___: DUPX_Ctrl_Params::setParamsStep1 FILE: /var/www/html/dup-installer/ctrls/classes/class.ctrl.ajax.php[183]
+TRACE[6] CLASS___: DUPX_Ctrl_ajax::actions    FILE: /var/www/html/dup-installer/ctrls/classes/class.ctrl.ajax.php[95]
+TRACE[7] CLASS___: DUPX_Ctrl_ajax::controller FILE: /var/www/html/dup-installer/main.installer.php[60]
+
+GET USERS ON CURRENT DATABASE FAILED. Users tables doesn't exist, continue with orverwrite installation but with option keep users disabled
+
+AJAX ACTION [sparam_s1] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/html/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+INITIALIZE FILTERS
+--------------------------------------
+PATHS MAPPING : "/var/www/html"
+--------------------------------------
+********************************************************************************
+* DUPLICATOR LITE: Install-Log
+* STEP-1 START @ 01:31:49
+* NOTICE: Do NOT post to public sites or forums!!
+********************************************************************************
+USER INPUTS
+INSTALL TYPE________: single site
+BLOG NAME___________: "Get crypto"
+HOME URL NEW________: "https://get-crypto-preview.b-art-it.ru"
+SITE URL NEW________: "https://get-crypto-preview.b-art-it.ru"
+CONTENT URL NEW_____: "https://get-crypto-preview.b-art-it.ru/wp-content"
+UPLOAD URL NEW______: "https://get-crypto-preview.b-art-it.ru/wp-content/uploads"
+PLUGINS URL NEW_____: "https://get-crypto-preview.b-art-it.ru/wp-content/plugins"
+MUPLUGINS URL NEW___: "https://get-crypto-preview.b-art-it.ru/wp-content/mu-plugins"
+HOME PATH NEW_______: "/var/www/html"
+SITE PATH NEW_______: "/var/www/html"
+CONTENT PATH NEW____: "/var/www/html/wp-content"
+UPLOAD PATH NEW_____: "/var/www/html/wp-content/uploads"
+PLUGINS PATH NEW____: "/var/www/html/wp-content/plugins"
+MUPLUGINS PATH NEW__: "/var/www/html/wp-content/mu-plugins"
+ARCHIVE ACTION______: "donothing"
+SKIP WP FILES_______: "none"
+ARCHIVE ENGINE______: "ziparchivechunking"
+SET DIR PERMS_______: true
+DIR PERMS VALUE_____: 0755
+SET FILE PERMS______: true
+FILE PERMS VALUE____: 0644
+SAFE MODE___________: 0
+LOGGING_____________: 1
+ZIP THROTTLING______: false
+WP CONFIG___________: "modify"
+HTACCESS CONFIG_____: "new"
+OTHER CONFIG________: "new"
+FILE TIME___________: "current"
+********************************************************************************
+
+REMOVE FILTERS
+	DIR : "/var/www/html/dup-installer"
+	FILE: "/var/www/html/20250227_getcrypto_[HASH]_20250227095921_installer-backup.php"
+	FILE: "/var/www/html/20250227_getcrypto_[HASH]_20250227095921_archive.zip"
+	FILE: "/var/www/html/dup-installer-bootlog__0bd38d3-27095921.txt"
+EXTRACTION FILTERS
+	DIR : "dup-installer"
+	FILE: "20250227_getcrypto_[HASH]_20250227095921_installer-backup.php"
+--------------------------------------
+
+
+EXTRACTION: ZIP CHUNKING >>> START
+MAINTENANCE MODE ENABLE
+BEFORE EXTRACION ACTIONS
+
+*** RESET CONFIG FILES IN CURRENT HOSTING >>> START
+RESET CONFIG FILES: I'M GOING TO MOVE CONFIG FILE "wp-config.php" IN ORIGINAL FOLDER
+	CONFIG FILE HAS BEEN RESET
+RESET CONFIG FILES: I'M GOING TO MOVE CONFIG FILE ".htaccess" IN ORIGINAL FOLDER
+	CONFIG FILE HAS BEEN RESET
+
+*** RESET CONFIG FILES IN CURRENT HOSTING >>> END
+MAINTENANCE MODE ENABLE
+
+*** CREATE FOLDER AND PERMISSION PREPARE
+FOLDER PREPARE DONE
+ARCHIVE OFFSET 0
+FILE EXTRACTION: done processing last file in list of 10198
+
+EXTRACTION: ZIP CHUNKING >>> DONE
+
+EXTRACTION COMPLETE @ 01:31:51 - RUNTIME: 1.7692 sec. - Files processed: 9,591 of 9,591
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/html/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [dbinstall] START
+ADD PREFIX META MAP ID 0 crypto_
+
+
+
+********************************************************************************
+* DUPLICATOR LITE: INSTALL-LOG
+* STEP-2 START @ 01:31:51
+* NOTICE: Do NOT post to public sites or forums!!
+********************************************************************************
+USER INPUTS
+DB ENGINE___________: "chunk"
+VIEW MODE___________: "basic"
+DB ACTION___________: "empty"
+DB HOST_____________: "**OBSCURED**"
+DB NAME_____________: "**OBSCURED**"
+DB PASS_____________: "**OBSCURED**"
+DB PORT_____________: "**OBSCURED**"
+USER MODE___________: "overwrite"
+TABLE PREFIX________: "crypto_"
+MYSQL MODE__________: "DEFAULT"
+MYSQL MODE OPTS_____: ""
+CHARSET_____________: "utf8mb4"
+COLLATE_____________: ""
+CUNKING_____________: true
+VIEW CREATION_______: true
+STORED PROCEDURE____: true
+FUNCTIONS___________: true
+REMOVE DEFINER______: false
+SPLIT CREATES_______: true
+--------------------------------------
+TABLES
+--------------------------------------
+TABLE "crypto_actionscheduler_actions"__________________[ROWS:       2] [EXTRACT|REPLACE] [INST NAME: crypto_actionscheduler_actions]
+TABLE "crypto_actionscheduler_claims"___________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: crypto_actionscheduler_claims]
+TABLE "crypto_actionscheduler_groups"___________________[ROWS:       1] [EXTRACT|REPLACE] [INST NAME: crypto_actionscheduler_groups]
+TABLE "crypto_actionscheduler_logs"_____________________[ROWS:       6] [EXTRACT|REPLACE] [INST NAME: crypto_actionscheduler_logs]
+TABLE "crypto_commentmeta"______________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: crypto_commentmeta]
+TABLE "crypto_comments"_________________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: crypto_comments]
+TABLE "crypto_duplicator_packages"______________________[ROWS:       1] [EXTRACT|REPLACE] [INST NAME: crypto_duplicator_packages]
+TABLE "crypto_itsec_bans"_______________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: crypto_itsec_bans]
+TABLE "crypto_itsec_dashboard_events"___________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: crypto_itsec_dashboard_events]
+TABLE "crypto_itsec_dashboard_lockouts"_________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: crypto_itsec_dashboard_lockouts]
+TABLE "crypto_itsec_distributed_storage"________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: crypto_itsec_distributed_storage]
+TABLE "crypto_itsec_fingerprints"_______________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: crypto_itsec_fingerprints]
+TABLE "crypto_itsec_firewall_rules"_____________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: crypto_itsec_firewall_rules]
+TABLE "crypto_itsec_geolocation_cache"__________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: crypto_itsec_geolocation_cache]
+TABLE "crypto_itsec_lockouts"___________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: crypto_itsec_lockouts]
+TABLE "crypto_itsec_logs"_______________________________[ROWS:      31] [EXTRACT|REPLACE] [INST NAME: crypto_itsec_logs]
+TABLE "crypto_itsec_mutexes"____________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: crypto_itsec_mutexes]
+TABLE "crypto_itsec_opaque_tokens"______________________[ROWS:       4] [EXTRACT|REPLACE] [INST NAME: crypto_itsec_opaque_tokens]
+TABLE "crypto_itsec_temp"_______________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: crypto_itsec_temp]
+TABLE "crypto_itsec_user_groups"________________________[ROWS:       5] [EXTRACT|REPLACE] [INST NAME: crypto_itsec_user_groups]
+TABLE "crypto_itsec_vulnerabilities"____________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: crypto_itsec_vulnerabilities]
+TABLE "crypto_links"____________________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: crypto_links]
+TABLE "crypto_options"__________________________________[ROWS:     244] [EXTRACT|REPLACE] [INST NAME: crypto_options]
+TABLE "crypto_postmeta"_________________________________[ROWS:     430] [EXTRACT|REPLACE] [INST NAME: crypto_postmeta]
+TABLE "crypto_posts"____________________________________[ROWS:     218] [EXTRACT|REPLACE] [INST NAME: crypto_posts]
+TABLE "crypto_rank_math_internal_links"_________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: crypto_rank_math_internal_links]
+TABLE "crypto_rank_math_internal_meta"__________________[ROWS:      10] [EXTRACT|REPLACE] [INST NAME: crypto_rank_math_internal_meta]
+TABLE "crypto_termmeta"_________________________________[ROWS:      10] [EXTRACT|REPLACE] [INST NAME: crypto_termmeta]
+TABLE "crypto_terms"____________________________________[ROWS:      18] [EXTRACT|REPLACE] [INST NAME: crypto_terms]
+TABLE "crypto_term_relationships"_______________________[ROWS:      33] [EXTRACT|REPLACE] [INST NAME: crypto_term_relationships]
+TABLE "crypto_term_taxonomy"____________________________[ROWS:      18] [EXTRACT|REPLACE] [INST NAME: crypto_term_taxonomy]
+TABLE "crypto_usermeta"_________________________________[ROWS:      59] [EXTRACT|REPLACE] [INST NAME: crypto_usermeta]
+TABLE "crypto_users"____________________________________[ROWS:       1] [EXTRACT|REPLACE] [INST NAME: crypto_users]
+********************************************************************************
+
+--------------------------------------
+DATABASE-ENVIRONMENT
+--------------------------------------
+MYSQL VERSION:	This Server: 5.7.44 -- Build Server: 5.7.39
+FILE SIZE:	dup-database__[HASH].sql (863.39KB)
+TIMEOUT:	5000
+MAXPACK:	4194304
+SQLMODE-GLOBAL:	ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION
+SQLMODE-SESSION:NO_AUTO_VALUE_ON_ZERO
+DROP ALL TABLES
+DROP TABLE wp_commentmeta
+DROP TABLE wp_comments
+DROP TABLE wp_duplicator_packages
+DROP TABLE wp_links
+DROP TABLE wp_options
+DROP TABLE wp_postmeta
+DROP TABLE wp_posts
+DROP TABLE wp_term_relationships
+DROP TABLE wp_term_taxonomy
+DROP TABLE wp_termmeta
+DROP TABLE wp_terms
+DROP TABLE wp_usermeta
+DROP TABLE wp_users
+--------------------------------------
+DATABASE RESULTS
+--------------------------------------
+QUERY FIXES
+GLOBAL RULES ADDED: PROC AND VIEWS
+
+QUERY FIXES GLOBAL RULES
+	SEARCH  => /^(\s*(?:\/\*!\d+\s)?\s*(?:CREATE.+)?DEFINER\s*=)([^\*\s]+)(.*)$/m
+	REPLACE => $1`get-crypto`@`%`$3
+
+	SEARCH  => /^(\s*CREATE.+(?:PROCEDURE|FUNCTION)[\s\S]*)(BEGIN)([\s\S]*)$/
+	REPLACE => $1SQL SECURITY INVOKER
+$2$3
+
+--------------------------------------
+** DATABASE CHUNK install start
+--------------------------------------
+DATABASE CHUNK SEEK POSITION: 0
+Auto Commit set to false successfully
+NO TABLE TO SKIP
+DATABASE CHUNK: CREATION TABLE MARKER FOUND
+Auto Commit set to true successfully
+--------------------------------------
+** DATABASE CHUNK install end
+--------------------------------------
+ERRORS FOUND:	0
+DROPPED TABLES:	13
+RENAMED TABLES:	0
+QUERIES RAN:	1127
+
+TABLES ROWS IN DATABASE AFTER EXTRACTION
+
+TABLE "crypto_actionscheduler_actions"__________________[ROWS:     2]
+TABLE "crypto_actionscheduler_claims"___________________[ROWS:     0]
+TABLE "crypto_actionscheduler_groups"___________________[ROWS:     1]
+TABLE "crypto_actionscheduler_logs"_____________________[ROWS:     6]
+TABLE "crypto_commentmeta"______________________________[ROWS:     0]
+TABLE "crypto_comments"_________________________________[ROWS:     0]
+TABLE "crypto_duplicator_packages"______________________[ROWS:     1]
+TABLE "crypto_itsec_bans"_______________________________[ROWS:     0]
+TABLE "crypto_itsec_dashboard_events"___________________[ROWS:     0]
+TABLE "crypto_itsec_dashboard_lockouts"_________________[ROWS:     0]
+TABLE "crypto_itsec_distributed_storage"________________[ROWS:     0]
+TABLE "crypto_itsec_fingerprints"_______________________[ROWS:     0]
+TABLE "crypto_itsec_firewall_rules"_____________________[ROWS:     0]
+TABLE "crypto_itsec_geolocation_cache"__________________[ROWS:     0]
+TABLE "crypto_itsec_lockouts"___________________________[ROWS:     0]
+TABLE "crypto_itsec_logs"_______________________________[ROWS:    31]
+TABLE "crypto_itsec_mutexes"____________________________[ROWS:     0]
+TABLE "crypto_itsec_opaque_tokens"______________________[ROWS:     4]
+TABLE "crypto_itsec_temp"_______________________________[ROWS:     0]
+TABLE "crypto_itsec_user_groups"________________________[ROWS:     5]
+TABLE "crypto_itsec_vulnerabilities"____________________[ROWS:     0]
+TABLE "crypto_links"____________________________________[ROWS:     0]
+TABLE "crypto_options"__________________________________[ROWS:   244]
+TABLE "crypto_postmeta"_________________________________[ROWS:   430]
+TABLE "crypto_posts"____________________________________[ROWS:   218]
+TABLE "crypto_rank_math_internal_links"_________________[ROWS:     0]
+TABLE "crypto_rank_math_internal_meta"__________________[ROWS:    10]
+TABLE "crypto_term_relationships"_______________________[ROWS:    33]
+TABLE "crypto_term_taxonomy"____________________________[ROWS:    18]
+TABLE "crypto_termmeta"_________________________________[ROWS:    10]
+TABLE "crypto_terms"____________________________________[ROWS:    18]
+TABLE "crypto_usermeta"_________________________________[ROWS:    59]
+TABLE "crypto_users"____________________________________[ROWS:     1]
+
+INSERT DATA RUNTIME: 1.0863 sec.
+STEP-2 COMPLETE @ 01:31:52 - RUNTIME: 1.0863 sec.
+AJAX ACTION [dbinstall] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/html/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [webupdate] START
+
+====================================
+SET SEARCH AND REPLACE LIST INSTALL TYPE single site
+====================================
+SEARCH ITEM[T:path |P:12] SEARCH: /Applications/MAMP/htdocs/get-crypto REPLACE: /var/www/html [SCOPE: ALL]
+SEARCH ITEM[T:urlnd|P:12] SEARCH: http://get-crypto REPLACE: https://get-crypto-preview.b-art-it.ru [SCOPE: ALL]
+CHUNK LOAD DATA: IS NULL 
+CHUNK ACTION: CURRENT [start][][]
+
+
+********************************************************************************
+DUPLICATOR LITE: INSTALL-LOG
+STEP-3 START @ 01:31:52
+NOTICE: Do NOT post to public sites or forums
+********************************************************************************
+CHARSET SERVER:	"utf8mb4"
+CHARSET CLIENT:	"utf8mb4"
+********************************************************************************
+OPTIONS:
+SKIP PATH REPLACE_____: false
+DISALLOW_FILE_EDIT____: [value = 1], [inWpConfig = 1]
+DISALLOW_FILE_MODS____: [value = ], [inWpConfig = ]
+AUTOSAVE_INTERVAL_____: [value = 60], [inWpConfig = ]
+WP_POST_REVISIONS_____: [value = 1], [inWpConfig = ]
+FORCE_SSL_ADMIN_______: [value = ], [inWpConfig = ]
+WP_AUTO_UPDATE_CORE___: [value = false], [inWpConfig = ]
+WP_CACHE______________: [value = ], [inWpConfig = ]
+WPCACHEHOME___________: [value = /], [inWpConfig = ]
+WP_DEBUG______________: [value = ], [inWpConfig = 1]
+WP_DEBUG_LOG__________: [value = ], [inWpConfig = ]
+WP_DEBUG_DISPLAY______: [value = 1], [inWpConfig = ]
+WP_DISABLE_FATAL_ERROR_HANDLER: [value = ], [inWpConfig = ]
+SCRIPT_DEBUG__________: [value = ], [inWpConfig = ]
+CONCATENATE_SCRIPTS___: [value = ], [inWpConfig = ]
+SAVEQUERIES___________: [value = ], [inWpConfig = ]
+ALTERNATE_WP_CRON_____: [value = ], [inWpConfig = ]
+DISABLE_WP_CRON_______: [value = ], [inWpConfig = ]
+WP_CRON_LOCK_TIMEOUT__: [value = 60], [inWpConfig = ]
+COOKIE_DOMAIN_________: [value = ], [inWpConfig = ]
+WP_MEMORY_LIMIT_______: [value = 40M], [inWpConfig = ]
+WP_MAX_MEMORY_LIMIT___: [value = 256M], [inWpConfig = ]
+WP_TEMP_DIR___________: [value = ], [inWpConfig = ]
+********************************************************************************
+
+********************************************************************************
+CHUNK PARAMS:
+maxIteration__________: 0
+timeOut_______________: 5000
+throttling____________: 2
+rowsPerPage___________: 1000
+********************************************************************************
+
+CHUNK ACTION: CURRENT [cleanup_trans][][]
+[PHP ERR][E_WARNING] MSG:foreach() argument must be of type array|object, string given [CODE:2|FILE:/var/www/html/dup-installer/src/Core/Deploy/Database/DbCleanup.php|LINE:95]
+CLEAN OPTIONS [crypto_options]
+	`option_name` = "duplicator_plugin_data_stats"
+	`option_name` LIKE "\_transient%"
+	`option_name` LIKE "\_site\_transient%"
+DATABASE OPTIONS DELETED [ROWS:    25]
+CHUNK ACTION: CURRENT [cleanup_extra][][]
+CLEANUP EXTRA
+	- SKIP DROP VIEWS
+	- SKIP DROP PROCS
+	- SKIP DROP FUNCS
+CHUNK ACTION: CURRENT [cleanup_packages][][]
+EMPTY PACKAGES TABLE
+CLEAN PACKAGES
+DATABASE PACKAGE DELETED [ROWS:     1]
+CHUNK ACTION: CURRENT [init][][]
+
+EVALUATE TABLE: "crypto_actionscheduler_actions"__________________[ROWS:     2][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/get-crypto" ============> "/var/www/html"
+	SEARCH[urlnd]  2:"http://get-crypto" ===============================> "https://get-crypto-preview.b-art-it.ru"
+	CHUNK ACTION: CURRENT [search_replace][crypto_actionscheduler_actions][0]
+
+EVALUATE TABLE: "crypto_actionscheduler_claims"___________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "crypto_actionscheduler_groups"___________________[ROWS:     1][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/get-crypto" ============> "/var/www/html"
+	SEARCH[urlnd]  2:"http://get-crypto" ===============================> "https://get-crypto-preview.b-art-it.ru"
+	CHUNK ACTION: CURRENT [search_replace][crypto_actionscheduler_groups][0]
+
+EVALUATE TABLE: "crypto_actionscheduler_logs"_____________________[ROWS:     6][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/get-crypto" ============> "/var/www/html"
+	SEARCH[urlnd]  2:"http://get-crypto" ===============================> "https://get-crypto-preview.b-art-it.ru"
+	CHUNK ACTION: CURRENT [search_replace][crypto_actionscheduler_logs][0]
+
+EVALUATE TABLE: "crypto_commentmeta"______________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "crypto_comments"_________________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "crypto_duplicator_packages"______________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "crypto_itsec_bans"_______________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "crypto_itsec_dashboard_events"___________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "crypto_itsec_dashboard_lockouts"_________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "crypto_itsec_distributed_storage"________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "crypto_itsec_fingerprints"_______________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "crypto_itsec_firewall_rules"_____________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "crypto_itsec_geolocation_cache"__________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "crypto_itsec_lockouts"___________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "crypto_itsec_logs"_______________________________[ROWS:    31][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/get-crypto" ============> "/var/www/html"
+	SEARCH[urlnd]  2:"http://get-crypto" ===============================> "https://get-crypto-preview.b-art-it.ru"
+	CHUNK ACTION: CURRENT [search_replace][crypto_itsec_logs][0]
+
+EVALUATE TABLE: "crypto_itsec_mutexes"____________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "crypto_itsec_opaque_tokens"______________________[ROWS:     4][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/get-crypto" ============> "/var/www/html"
+	SEARCH[urlnd]  2:"http://get-crypto" ===============================> "https://get-crypto-preview.b-art-it.ru"
+	CHUNK ACTION: CURRENT [search_replace][crypto_itsec_opaque_tokens][0]
+
+EVALUATE TABLE: "crypto_itsec_temp"_______________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "crypto_itsec_user_groups"________________________[ROWS:     5][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/get-crypto" ============> "/var/www/html"
+	SEARCH[urlnd]  2:"http://get-crypto" ===============================> "https://get-crypto-preview.b-art-it.ru"
+	CHUNK ACTION: CURRENT [search_replace][crypto_itsec_user_groups][0]
+
+EVALUATE TABLE: "crypto_itsec_vulnerabilities"____________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "crypto_links"____________________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "crypto_options"__________________________________[ROWS:   219][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/get-crypto" ============> "/var/www/html"
+	SEARCH[urlnd]  2:"http://get-crypto" ===============================> "https://get-crypto-preview.b-art-it.ru"
+	CHUNK ACTION: CURRENT [search_replace][crypto_options][0]
+
+EVALUATE TABLE: "crypto_postmeta"_________________________________[ROWS:   430][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/get-crypto" ============> "/var/www/html"
+	SEARCH[urlnd]  2:"http://get-crypto" ===============================> "https://get-crypto-preview.b-art-it.ru"
+	CHUNK ACTION: CURRENT [search_replace][crypto_postmeta][0]
+
+EVALUATE TABLE: "crypto_posts"____________________________________[ROWS:   218][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/get-crypto" ============> "/var/www/html"
+	SEARCH[urlnd]  2:"http://get-crypto" ===============================> "https://get-crypto-preview.b-art-it.ru"
+	CHUNK ACTION: CURRENT [search_replace][crypto_posts][0]
+
+EVALUATE TABLE: "crypto_rank_math_internal_links"_________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "crypto_rank_math_internal_meta"__________________[ROWS:    10][PG:   1][SCAN:no columns  ]
+
+EVALUATE TABLE: "crypto_termmeta"_________________________________[ROWS:    10][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/get-crypto" ============> "/var/www/html"
+	SEARCH[urlnd]  2:"http://get-crypto" ===============================> "https://get-crypto-preview.b-art-it.ru"
+	CHUNK ACTION: CURRENT [search_replace][crypto_termmeta][0]
+
+EVALUATE TABLE: "crypto_terms"____________________________________[ROWS:    18][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/get-crypto" ============> "/var/www/html"
+	SEARCH[urlnd]  2:"http://get-crypto" ===============================> "https://get-crypto-preview.b-art-it.ru"
+	CHUNK ACTION: CURRENT [search_replace][crypto_terms][0]
+
+EVALUATE TABLE: "crypto_term_relationships"_______________________[ROWS:    33][PG:   1][SCAN:no columns  ]
+
+EVALUATE TABLE: "crypto_term_taxonomy"____________________________[ROWS:    18][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/get-crypto" ============> "/var/www/html"
+	SEARCH[urlnd]  2:"http://get-crypto" ===============================> "https://get-crypto-preview.b-art-it.ru"
+	CHUNK ACTION: CURRENT [search_replace][crypto_term_taxonomy][0]
+
+EVALUATE TABLE: "crypto_usermeta"_________________________________[ROWS:    59][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/get-crypto" ============> "/var/www/html"
+	SEARCH[urlnd]  2:"http://get-crypto" ===============================> "https://get-crypto-preview.b-art-it.ru"
+	CHUNK ACTION: CURRENT [search_replace][crypto_usermeta][0]
+
+EVALUATE TABLE: "crypto_users"____________________________________[ROWS:     1][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/Applications/MAMP/htdocs/get-crypto" ============> "/var/www/html"
+	SEARCH[urlnd]  2:"http://get-crypto" ===============================> "https://get-crypto-preview.b-art-it.ru"
+	CHUNK ACTION: CURRENT [search_replace][crypto_users][0]
+--------------------------------------
+SCANNED:	Tables:33 	|	 Rows:1022 	|	 Cells:8643 
+UPDATED:	Tables:4 	|	 Rows:248 	|	 Cells:252 
+ERRORS:		0 
+RUNTIME:	0.272100 sec
+CHUNK ACTION: CURRENT [rem_maintenance][][]
+
+====================================
+REMOVE MAINTENANCE MODE
+====================================
+MAINTENANCE MODE DISABLE
+CHUNK ACTION: CURRENT [config_update][][]
+SET CONFIG FILES
+Retained original entry wpconfig target:/var/www/html/wp-config.php
+New htaccess file created:/var/www/html/.htaccess
+
+====================================
+CONFIGURATION FILE UPDATES
+====================================
+	UPDATE ABSPATH "dirname(__FILE__) . '/'"
+	UPDATE DB_NAME ""get-crypto""
+	UPDATE DB_USER "** OBSCURED **"
+	UPDATE DB_PASSWORD "** OBSCURED **"
+	UPDATE DB_HOST ""mysql""
+	UPDATE DB_CHARSET "utf8mb4"
+	UPDATE DB_COLLATE ""
+	WP CONFIG UPDATE DISALLOW_FILE_EDIT "true"
+	WP CONFIG UPDATE WP_DEBUG "false"
+	
+*** UPDATED WP CONFIG FILE ***
+
+====================================
+HTACCESS UPDATE
+====================================
+
+WEB SERVER CONFIGURATION FILE UPDATED:
+- Preparing .htaccess file with basic setup.
+HTACCESS FILE - Successfully updated the .htaccess file setting.
+
+====================================
+INDEX.PHP UPDATE
+====================================
+INDEX.PHP updated with new blog header "dirname(__FILE__) . '/wp-blog-header.php'"
+
+CHUNK ACTION: CURRENT [gen_update][][]
+
+====================================
+GENERAL UPDATES
+====================================
+
+====================================
+MANAGE PLUGINS
+====================================
+CHUNK ACTION: CURRENT [gen_clean][][]
+
+====================================
+GENERAL CLEANUP
+====================================
+RESET ALL USERS SESSION TOKENS
+MIGRATION INFO SET
+CHUNK ACTION: CURRENT [create_admin][][]
+
+====================================
+RESET USERS PASSWORD
+====================================
+CHUNK ACTION: CURRENT [notice_test][][]
+
+====================================
+CHECK FOR INDEX.HTML
+====================================
+NO INDEX.HTML WAS FOUND
+
+====================================
+NOTICES TEST
+====================================
+No General Notices Found
+
+CHUNK ACTION: CURRENT [cleanup_tmp_files][][]
+
+====================================
+CLEANUP TMP FILES
+====================================
+CHUNK ACTION: CURRENT [set_files_perms][][]
+
+====================================
+SET PARAMS PERMISSION
+====================================
+
+*** SET FOLDER PERMISSION AFTER EXTRACTION
+--------------------------------------
+PATHS MAPPING : "/var/www/html"
+--------------------------------------
+SET FOLDER PERMISSION DONE
+CHUNK ACTION: CURRENT [final_report][][]
+
+====================================
+FINAL REPORT NOTICES
+====================================
+
+STEP-3 COMPLETE @ 01:31:53 - RUNTIME: 0.3609 sec. 
+
+
+AJAX ACTION [webupdate] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/html/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [finalpre] START
+AJAX ACTION [finalpre] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/html/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [finalafter] START
+AJAX ACTION [finalafter] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/html/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+[PHP ERR][E_NOTICE] MSG:ob_end_clean(): Failed to delete buffer. No buffer to delete [CODE:8|FILE:/var/www/html/dup-installer/main.installer.php|LINE:88]
+
+====================================
+NEXT STEP NOTICES
+====================================
+-----------------------
+[NOTICE] Plugin Solid Security Basic disabled by default
+	SECTIONS: plugins
+	LONG MSG: This plugin is deactivated by default automatically due to issues that one may encounter when migrating. You must reactivate from the WordPress admin panel after completing the installation or from the plugins tab.
+
+====================================
+
+====================================
+FINAL REPORT NOTICES LIST
+====================================
+-----------------------
+[NOTICE] Solid Security Basic has been deactivated
+	SECTIONS: plugins
+
+-----------------------
+[NOTICE] Activate Solid Security Basic after you login.
+	SECTIONS: plugins
+
+-----------------------
+[NOTICE] Warnings or notices on WordPress front-end tests!
+	SECTIONS: general
+	LONG MSG: SCRIPT FILE TEST: /var/www/html/index.php
+E_DEPRECATED Optional parameter $url declared before required parameter $position is implicitly treated as a required parameter
+	FILE: /var/www/html/wp-content/themes/get-crypto/inc/features.php[159]
+	--- TRACE ---
+	CLASS___: Duplicator\Installer\Utils\Tests\WP\TestsErrorHandler::shutdownFILE: [-1]
+-----
+For solutions to these issues see the online FAQs 
+https://duplicator.com/knowledge-base/ 
+
+
+====================================
+LOG-TIME[/var/www/html/dup-installer/ctrls/ctrl.base.php:227][DELTA:   0.03011]  MESSAGE:END RENDER PAGE

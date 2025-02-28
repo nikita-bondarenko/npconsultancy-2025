@@ -1,0 +1,324 @@
+.pay-comfortably {
+    @media (min-width: 1023px) {
+        margin: -52px 0 -70px;
+    }
+
+    @media (min-width: 1439px) {
+        margin: -21px 0 -70px;
+    }
+
+    @media (min-width: 1919px) {
+        margin: 220px 0 -53px;
+    }
+
+    &__body {
+        padding: 181px 0 263px;
+        margin: 0 auto;
+        max-width: 1050px;
+        position: relative;
+        text-align: center;
+
+        @media (max-width: 1919px) {
+            padding: 183px 0 262px;
+        }
+
+        @media (max-width: 1439px) {
+            padding: 244px 0 234px;
+        }
+
+        @media (max-width: 1023px) {
+            padding: 138px 0 311px;
+        }
+
+        @media (max-width: 767px) {
+            padding: 136px 0 161px;
+        }
+    }
+
+    &__type {
+        position: absolute;
+        border-radius: 50%;
+
+        &--alfa {
+            top: 8px;
+            left: 50%;
+            transform: translate(-78%, 0) rotate(-10deg);
+
+            @media (max-width: 767px) {
+                width: 48px;
+                top: 14px;
+                transform: translateX(-101%) rotate(-10deg);
+            }
+        }
+
+        &--ozon {
+            top: 135px;
+            left: 70.1%;
+            transform: rotate(-15deg);
+
+            @media (max-width: 1023px) {
+                top: 111px;
+                left: 79.3%;
+            }
+
+            @media (max-width: 767px) {
+                width: 30px;
+                top: 77px;
+                left: 75.5%;
+            }
+        }
+
+        &--sber {
+            top: 112px;
+            left: 88.3%;
+            transform: rotate(-15deg);
+
+            @media (max-width: 1023px) {
+                top: 24px;
+                left: auto;
+                right: 0;
+                transform: translateX(70%) rotate(-15deg);
+            }
+
+            @media (max-width: 767px) {
+                width: 44px;
+                top: 25px;
+                transform: translateX(75%) rotate(-15deg);
+            }
+        }
+
+        &--tbank {
+            top: 50%;
+            right: -43px;
+            transform: translate(0, -45%) rotate(20deg);
+
+            @media (max-width: 1023px) {
+                right: 0;
+                transform: translate(62%, -29%) rotate(20deg);
+            }
+
+            @media (max-width: 767px) {
+                width: 48px;
+                transform: translate(62%, -94%) rotate(20deg);
+            }
+        }
+
+        &--vtb {
+            top: 50%;
+            left: 77.5%;
+            transform: translate(0, 46%) rotate(30deg);
+
+            @media (max-width: 1023px) {
+                left: 82.5%;
+                transform: translate(0, 65%) rotate(30deg);
+            }
+
+            @media (max-width: 767px) {
+                width: 30px;
+                top: 58.8%;
+                left: auto;
+                right: 0;
+                transform: translate(93%, 65%) rotate(30deg);
+            }
+        }
+
+        &--tochka {
+            top: 71%;
+            left: 86.7%;
+            transform: rotate(-35deg);
+
+            @media (max-width: 1023px) {
+                top: 81.7%;
+                right: 0;
+                left: auto;
+                transform: translateX(79%) rotate(-35deg);
+            }
+
+            @media (max-width: 767px) {
+                width: 32px;
+                top: 86%;
+                transform: translateX(74%) rotate(-35deg);
+            }
+        }
+
+        &--usdt {
+            top: 80.6%;
+            left: 66.3%;
+            transform: rotate(17deg);
+
+            @media (max-width: 1023px) {
+                top: 78.5%;
+                left: 73.9%;
+            }
+
+            @media (max-width: 767px) {
+                width: 30px;
+                top: 81%;
+                left: 77.2%;
+            }
+        }
+
+        &--open {
+            top: 86.3%;
+            left: 50%;
+            transform: translate(-37%, 0) rotate(30deg);
+
+            @media (max-width: 1023px) {
+                top: 84.8%;
+            }
+
+            @media (max-width: 767px) {
+                width: 56px;
+                top: 86.9%;
+                transform: translateX(-26%) rotate(30deg);
+            }
+        }
+
+        &--pochta {
+            top: 78.6%;
+            left: 21.8%;
+            transform: rotate(15deg);
+
+            @media (max-width: 1023px) {
+                top: 75.1%;
+                left: 17.1%;
+            }
+
+            @media (max-width: 767px) {
+                width: 44px;
+                top: 78.8%;
+                left: 18.1%;
+            }
+        }
+
+        &--sovcom {
+            top: 50%;
+            left: -37px;
+            transform: translate(0, 54.5%) rotate(-45deg);
+
+            @media (max-width: 1023px) {
+                top: 82.4%;
+                left: 0;
+                transform: translateX(-68.7%) rotate(-45deg);
+            }
+
+            @media (max-width: 767px) {
+                width: 48px;
+                top: 83%;
+                transform: translateX(-55%) rotate(-45deg);
+            }
+        }
+
+        &--euro {
+            top: 50%;
+            left: 12.8%;
+            transform: translate(0, 47%) rotate(-30deg);
+
+            @media (max-width: 1023px) {
+                left: 0;
+                transform: translate(-62%, 74%) rotate(-30deg);
+            }
+
+            @media (max-width: 767px) {
+                width: 32px;
+                top: 43.2%;
+                transform: translateX(-67%) rotate(-30deg);
+            }
+        }
+
+        &--raiffeisen {
+            top: 50%;
+            left: 19.2%;
+            transform: translate(0, -130%) rotate(-10deg);
+
+            @media (max-width: 1919px) {
+                width: 53px;
+                top: 36%;
+                left: 21.7%;
+                transform: rotate(-10deg);
+            }
+
+            @media (max-width: 1439px) {
+                width: 72px;
+                top: 50%;
+                left: 22.5%;
+                transform: translate(0, -114%) rotate(-10deg);
+            }
+
+            @media (max-width: 1023px) {
+                left: 4%;
+                transform: translateY(-119.3%) rotate(-10deg);
+            }
+
+            @media (max-width: 767px) {
+                width: 44px;
+                top: 26%;
+                left: -1.1%;
+                transform: rotate(-10deg);
+            }
+        }
+
+        &--usd {
+            top: 21.2%;
+            left: 1.2%;
+            transform: rotate(-45deg);
+
+            @media (max-width: 1023px) {
+                top: 35px;
+                left: 0;
+                transform: translateX(-101%) rotate(-45deg);
+            }
+
+            @media (max-width: 767px) {
+                width: 32px;
+                top: 6px;
+                transform: translateX(-103%) rotate(-45deg);
+            }
+        }
+
+        &--rnkb {
+            top: 11.7%;
+            left: 20.2%;
+            transform: rotate(30deg);
+
+            @media (max-width: 1439px) {
+                left: 23.2%;
+            }
+
+            @media (max-width: 1023px) {
+                left: 11%;
+            }
+
+            @media (max-width: 767px) {
+                width: 44px;
+                top: 10.3%;
+                left: 9.4%;
+            }
+        }
+    }
+
+    &__title {
+        margin-bottom: 48px;
+        font-size: 148px;
+        line-height: 85%;
+        letter-spacing: -0.055em;
+
+        @media (max-width: 1439px) {
+            font-size: 128px;
+        }
+
+        @media (max-width: 1023px) {
+            font-size: 100px;
+        }
+
+        @media (max-width: 767px) {
+            margin-bottom: 24px;
+            font-size: 48px;
+        }
+    }
+
+    &__text {
+        margin: 0 auto;
+        max-width: 584px;
+    }
+}
