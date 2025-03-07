@@ -38,7 +38,6 @@ function get_all_articles_link()
     return $all_articles_link;
 }
 
-
 function get_image_data($id, $size = 'full')
 {
     $image_url = wp_get_attachment_image_url($id, $size);
@@ -146,14 +145,15 @@ function crypto_get_excerpt($args = ''): string
     return $text;
 }
 
-function crypto_breadcrumbs()
+function crypto_breadcrumbs($extra_classes = '')
 {
     if (is_front_page()) return;
 
     global $post;
     $position = 1;
+    $breadcrumbs_classes = "breadcrumbs" . ($extra_classes ? " " . $extra_classes : $extra_classes);
 
-    echo '<nav class="breadcrumbs" itemscope itemtype="https://schema.org/BreadcrumbList">';
+    echo "<nav class='$breadcrumbs_classes' itemscope itemtype='https://schema.org/BreadcrumbList'>";
     echo '<ol class="breadcrumbs__list">';
 
     function render_breadcrumb_item($name, $url = '', $position, $is_last = false)
@@ -181,9 +181,13 @@ function crypto_breadcrumbs()
 
     if (is_single()) {
         $categories = get_the_category();
+
+        render_breadcrumb_item(get_the_title(192), get_permalink(192), $position++);
+
         if ($categories) {
             render_breadcrumb_item($categories[0]->name, get_category_link($categories[0]->term_id), $position++);
         }
+
         render_breadcrumb_item(get_the_title(), '', $position, true);
     } elseif (is_page()) {
         $parent_pages = [];
@@ -292,4 +296,28 @@ function crypto_pagination($query = null, $base = null)
             </a>
 <?php }
     }
+}
+
+function get_article_headings($content)
+{
+    $matches = [];
+    preg_match_all('/<h([2])[^>]*class="wp-block-heading"[^>]*>(.*?)<\/h\1>/i', $content, $matches, PREG_SET_ORDER);
+
+    $headings = [];
+
+    $headings[] = [
+        'slug'    => sanitize_title(get_the_title()),
+        'level' => 1,
+        'title' => get_the_title(),
+    ];
+
+    foreach ($matches as $match) {
+        $headings[] = [
+            'slug'    => sanitize_title(trim(strip_tags($match[2]))),
+            'level' => (int) $match[1],
+            'title' => trim(strip_tags($match[2]))
+        ];
+    }
+
+    return $headings;
 }

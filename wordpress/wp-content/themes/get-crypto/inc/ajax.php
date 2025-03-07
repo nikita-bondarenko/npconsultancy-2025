@@ -265,3 +265,37 @@ function crypto_search_faq()
 
 add_action('wp_ajax_search_faq', 'crypto_search_faq');
 add_action('wp_ajax_nopriv_search_faq', 'crypto_search_faq');
+
+// Adding a viewer of views for articles
+
+function track_article_views()
+{
+    if (!isset($_POST['post_id'])) {
+        wp_send_json_error('No post ID');
+    }
+
+    $post_id = intval($_POST['post_id']);
+
+    if (get_post_type($post_id) !== 'post') {
+        wp_send_json_error('Not a post type "post"');
+    }
+
+    $cookie_name = 'viewed_post_' . $post_id;
+
+    if (isset($_COOKIE[$cookie_name])) {
+        wp_send_json_success(['message' => 'Already counted']);
+    }
+
+    $views = get_field('views', $post_id);
+    $views = $views ? intval($views) : 0;
+
+    update_field('views', $views + 1, $post_id);
+
+    setcookie($cookie_name, '1', time() + 86400, "/");
+
+    wp_send_json_success(['views' => $views + 1]);
+}
+
+
+add_action('wp_ajax_nopriv_track_article_views', 'track_artice_views');
+add_action('wp_ajax_track_article_views', 'track_article_views');

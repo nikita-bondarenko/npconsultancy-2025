@@ -23,6 +23,7 @@ function crypto_enqueue_scripts()
     wp_enqueue_script('lozad', CRYPTO_THEME_URI . '/assets/js/lozad.min.js', [], false, ['in_footer' => true, 'strategy' => 'defer']);
     wp_enqueue_script('crypto-script', CRYPTO_THEME_URI . '/assets/js/script.js', $dependencies, CRYPTO_VERSION, ['in_footer' => true, 'strategy' => 'defer']);
     wp_add_inline_script('crypto-script', "const GET_CRYPTO_THEME = " . json_encode([
+        'ID'              => get_the_ID(),
         'ajaxUrl'         => admin_url('admin-ajax.php'),
         'restUrl'         => get_rest_url(null, '/wp/v2/'),
         'nonce'           => wp_create_nonce('crypto-nonce'),
@@ -107,3 +108,34 @@ function crypto_mce_set($init_array)
 }
 
 add_filter('tiny_mce_before_init', 'crypto_mce_set');
+
+// Adding ID for headlines in articles content
+
+function add_ids_to_headings($content)
+{
+    if (!is_single() || get_post_type() !== 'post') {
+        return $content;
+    }
+
+    return preg_replace_callback(
+        '/<h([2])([^>]*)class="wp-block-heading"([^>]*)>(.*?)<\/h\1>/i',
+        function ($matches) {
+            [$full, $level, $attrs_before, $attrs_after, $title] = $matches;
+
+            $id = sanitize_title(strip_tags($title));
+
+            return sprintf(
+                '<h%s %s class="wp-block-heading" id="%s" %s>%s</h%s>',
+                $level,
+                trim($attrs_before),
+                $id,
+                trim($attrs_after),
+                $title,
+                $level
+            );
+        },
+        $content
+    );
+}
+
+add_filter('the_content', 'add_ids_to_headings');

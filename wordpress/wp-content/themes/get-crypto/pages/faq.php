@@ -12,7 +12,7 @@ $faqs_categories = get_terms('faq-category');
 <main class="site-page">
     <section class="faqs" itemscope itemtype="https://schema.org/FAQPage">
         <div class="container">
-            <?= crypto_breadcrumbs(); ?>
+            <?= crypto_breadcrumbs('faqs__breadcrumbs'); ?>
             <h1 class="faqs__title h2"><?= the_field('faq_title'); ?></h1>
             <?php $faq_text = get_field('faq_text');
 
@@ -70,7 +70,8 @@ $faqs_categories = get_terms('faq-category');
 
                                 if ($all_faq_query->have_posts()) { ?>
                                     <?php while ($all_faq_query->have_posts()) {
-                                        $all_faq_query->the_post(); ?>
+                                        $all_faq_query->the_post();
+                                    ?>
                                         <li data-fold class="faqs__item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
                                             <div data-fold-btn class="faqs__item-button">
                                                 <h2 class="faqs__item-question" itemprop="name">
@@ -116,7 +117,8 @@ $faqs_categories = get_terms('faq-category');
                                 <ul data-tabcontent="<?= $category->term_id; ?>" data-accordion class="faqs__list">
 
                                     <?php while ($faq_query->have_posts()) {
-                                        $faq_query->the_post(); ?>
+                                        $faq_query->the_post();
+                                    ?>
                                         <li data-fold class="faqs__item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
                                             <div data-fold-btn class="faqs__item-button">
                                                 <h2 class="faqs__item-question" itemprop="name">

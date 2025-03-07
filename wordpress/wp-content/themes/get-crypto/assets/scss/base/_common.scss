@@ -25,8 +25,10 @@ body {
         border: 1px solid transparent;
     }
 
-    scrollbar-width: 4px;
-    scrollbar-color: $generalBlackColor #fff;
+    @supports not selector(::-webkit-scrollbar) {
+        scrollbar-width: 4px;
+        scrollbar-color: $generalBlackColor #fff;
+    }
 
     & * {
         &:not(img) {

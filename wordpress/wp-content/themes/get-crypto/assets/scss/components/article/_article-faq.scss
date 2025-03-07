@@ -1,0 +1,126 @@
+@use "../../base/globals" as *;
+
+.article-faq {
+    padding: 40px;
+
+    @media (max-width: 767px) {
+        padding: 20px;
+    }
+
+    @media (max-width: 374px) {
+        padding: 16px;
+    }
+
+    &__title {
+        margin-bottom: 52px;
+
+        @media (max-width: 1279px) {
+            margin-bottom: 56px;
+            font-size: 24px;
+            line-height: 124%;
+        }
+    }
+
+    &__list {
+        counter-reset: item;
+    }
+
+    &__item {
+        padding-bottom: 20px;
+        counter-increment: item;
+        position: relative;
+
+        @media (max-width: 1279px) {
+            padding-bottom: 24px;
+        }
+
+        &::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 48px;
+            right: 0;
+            height: 1px;
+            background: $generalButtonStroke;
+        }
+
+        &:not(:last-child) {
+            margin-bottom: 20px;
+
+            @media (max-width: 1279px) {
+                margin-bottom: 24px;
+            }
+        }
+
+        &-button {
+            padding-right: 16px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            cursor: pointer;
+
+            &.is-active {
+                & .article-faq__item-arrow {
+                    transform: rotate(180deg);
+                }
+            }
+
+            &::before {
+                padding: 2px;
+                content: counter(item);
+                width: 32px;
+                height: 32px;
+                background: $generalBgGrayColor;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex: none;
+            }
+        }
+
+        &-question {
+            font-weight: 500;
+        }
+
+        &-arrow {
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: auto;
+            flex: none;
+            transition: all 0.3s ease-in-out 0s;
+        }
+
+        &-wrapper {
+            height: 0;
+            overflow: hidden;
+            will-change: height;
+            transition: all 0.3s ease-in-out 0s;
+        }
+
+        &-content {
+            padding-top: 4px;
+            padding-left: 48px;
+            padding-right: 56px;
+            padding-bottom: 12px;
+
+            @media (max-width: 1279px) {
+                padding-top: 8px;
+                padding-bottom: 8px;
+            }
+
+            @media (max-width: 767px) {
+                padding-right: 0;
+            }
+
+            & br {
+                @media (max-width: 767px) {
+                    display: none;
+                }
+            }
+        }
+    }
+}

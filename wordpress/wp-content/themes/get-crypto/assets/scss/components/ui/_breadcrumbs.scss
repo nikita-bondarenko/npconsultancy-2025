@@ -8,11 +8,28 @@
         margin-bottom: 32px;
     }
 
+    @media (max-width: 991px) {
+        white-space: nowrap;
+    }
+
     &__list {
         display: flex;
         column-gap: 20px;
         row-gap: 16px;
         flex-wrap: wrap;
+
+        @media (max-width: 991px) {
+            padding: 0 24px;
+            margin: 0 -24px;
+            flex-wrap: nowrap;
+            overflow: auto;
+            scrollbar-width: none;
+        }
+
+        @media (max-width: 767px) {
+            padding: 0 16px;
+            margin: 0 -16px;
+        }
     }
 
     &__item {

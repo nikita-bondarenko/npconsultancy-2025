@@ -17,16 +17,9 @@
         height: 32px;
     }
 
-    &:hover {
-        background: $generalHoverColor;
-        color: #fff;
-        border-color: $generalHoverColor;
-    }
-
+    &:hover,
     &:focus,
     &:active {
-        background: $generalFocusColor;
-        color: #fff;
-        border-color: $generalHoverColor;
+        border-color: #737b8c;
     }
 }

@@ -15,6 +15,7 @@ class GetCrypto {
         this.initScrollTop();
         this.initFaq();
         this.initBlog();
+        this.initTrackArticleViews();
     }
 
     initBlog() {
@@ -32,6 +33,7 @@ class GetCrypto {
         const blogSearch = blog.querySelector('.blog__search');
 
         initBlogSort();
+
         if (blogSearch && GET_CRYPTO_THEME) initBlogSearch();
 
         function initBlogSearch() {
@@ -572,8 +574,8 @@ class GetCrypto {
         if (!anchors) return;
 
         anchors.forEach(link => {
-            const href = link.getAttribute('href');
-            const scrollTarget = document.querySelector(href);
+            const href = link.getAttribute('href').slice(1);
+            const scrollTarget = document.getElementById(href);
 
             if (!scrollTarget) {
                 return;
@@ -599,6 +601,23 @@ class GetCrypto {
 
             lozadObserver.observe()
         });
+    }
+
+    async initTrackArticleViews() {
+        try {
+            const body = new URLSearchParams({
+                'action': 'track_article_views',
+                'post_id': GET_CRYPTO_THEME['ID'],
+            })
+            const response = await fetch(GET_CRYPTO_THEME.ajaxUrl, {
+                method: "POST",
+                headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                body: body,
+            });
+            const data = await response.json();
+        } catch (error) {
+            console.log('Ошибка', error);
+        }
     }
 
     debounce(func, delay) {

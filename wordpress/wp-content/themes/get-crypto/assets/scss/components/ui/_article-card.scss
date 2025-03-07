@@ -77,6 +77,13 @@
             @media (max-width: 479px) {
                 @include ibg-padding(287, 228);
             }
+
+            &--other-article {
+                
+                @media(min-width: 991px){
+                    @include ibg-padding(576, 226);
+                }
+            }
         }
     }
 

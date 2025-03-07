@@ -12,6 +12,8 @@
 
 //?==============<UI>==============
 
+@use "components/ui/article-block";
+@use "components/ui/content-block";
 @use "components/ui/article-card";
 @use "components/ui/tags";
 @use "components/ui/pagination";
@@ -32,15 +34,15 @@
 
 //?==============</UI>=============
 
-//?==============<Faqs>============== 
+//?==============<Faqs>==============
 
-@use 'components/faqs/faqs';
+@use "components/faqs/faqs";
 
 //?==============</Faqs>=============
 
-//?==============<Blog>============== 
+//?==============<Blog>==============
 
-@use 'components/blog/blog';
+@use "components/blog/blog";
 
 //?==============</Blog>=============
 
@@ -57,8 +59,18 @@
 
 //?==============</Homepage>=============
 
+//?==============<Article>==============
+
+@use "components/article/article-navigation";
+@use "components/article/socials-sidebar";
+@use "components/article/article-cta";
+@use "components/article/article-faq";
+@use "components/article/other-articles";
+@use "components/article/article";
+
+//?==============</Article>=============
+
 @use "components/marquee-tabs";
 @use "components/cta-sidebar";
-
 
 //*</Components>=================================================================================================

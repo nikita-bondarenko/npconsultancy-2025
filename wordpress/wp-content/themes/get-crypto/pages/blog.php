@@ -15,7 +15,7 @@ $posts_per_page = get_option('posts_per_page');
 <main class="site-page site-page--blog">
     <section class="blog">
         <div class="blog__container container">
-            <?= crypto_breadcrumbs(); ?>
+            <?= crypto_breadcrumbs('blog__breadcrumbs'); ?>
             <h1 class="blog__title h2"><?= the_field('blog_title'); ?></h1>
             <?php
             $blog_text = get_field('blog_text');

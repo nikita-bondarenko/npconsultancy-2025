@@ -16,8 +16,8 @@
         background: rgba(35, 38, 47, 0.08);
 
         &--purple {
-            background: #F2CCFF;
-            color: #AC26D9;
+            background: #f2ccff;
+            color: #ac26d9;
         }
 
         &--yellow {
@@ -38,6 +38,10 @@
         &--pink {
             background: $generalLightPinkColor;
             color: #ed80b1;
+        }
+
+        &--black-text {
+            color: $generalTextColor;
         }
     }
 }
