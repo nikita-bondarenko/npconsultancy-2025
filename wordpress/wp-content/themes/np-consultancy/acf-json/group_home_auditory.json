@@ -1,0 +1,80 @@
+{
+  "key": "group_home_auditory",
+  "title": "Блок: Для кого",
+  "fields": [
+    {
+      "key": "field_we_work_for_title",
+      "label": "Заголовок",
+      "name": "we_work_for_title",
+      "type": "text",
+      "instructions": "",
+      "required": false,
+      "conditional_logic": false,
+      "wrapper": {"width": "", "class": "", "id": ""},
+      "default_value": "",
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": ""
+    },
+    {
+      "key": "field_we_work_for_items",
+      "label": "Элементы",
+      "name": "we_work_for_items",
+      "type": "repeater",
+      "instructions": "",
+      "required": false,
+      "conditional_logic": false,
+      "wrapper": {"width": "", "class": "", "id": ""},
+      "collapsed": "",
+      "min": 0,
+      "max": 0,
+      "layout": "row",
+      "button_label": "Добавить элемент",
+      "sub_fields": [
+        {
+          "key": "field_we_work_for_item_title",
+          "label": "Заголовок элемента",
+          "name": "item_title",
+          "type": "text",
+          "instructions": "",
+          "required": false,
+          "conditional_logic": false,
+          "wrapper": {"width": "", "class": "", "id": ""},
+          "default_value": "",
+          "maxlength": "",
+          "placeholder": ""
+        },
+        {
+          "key": "field_we_work_for_item_text",
+          "label": "Текст",
+          "name": "item_text",
+          "type": "textarea",
+          "instructions": "",
+          "required": false,
+          "conditional_logic": false,
+          "wrapper": {"width": "", "class": "", "id": ""},
+          "default_value": "",
+          "maxlength": "",
+          "rows": 3,
+          "placeholder": ""
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {"param": "block", "operator": "==", "value": "acf/auditory"}
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "",
+  "show_in_rest": false,
+  "modified": 1755015600
+}

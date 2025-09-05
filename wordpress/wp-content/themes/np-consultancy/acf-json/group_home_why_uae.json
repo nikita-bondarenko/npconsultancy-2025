@@ -1,0 +1,31 @@
+{
+  "key": "group_home_why_uae",
+  "title": "Блок: Почему ОАЭ",
+  "fields": [
+    {"key": "field_why_uae_title", "label": "Заголовок", "name": "why_uae_title", "type": "text"},
+    {
+      "key": "field_why_uae_slides",
+      "label": "Слайды",
+      "name": "why_uae_slides",
+      "type": "repeater",
+      "layout": "row",
+      "button_label": "Добавить слайд",
+      "sub_fields": [
+      {"key": "field_why_uae_slide_image", "label": "Изображение", "name": "slide_image", "type": "image", "return_format": "url", "preview_size": "medium", "library": "all"},
+      {"key": "field_why_uae_slide_title_main", "label": "Заголовок", "name": "slide_title_main", "type": "text"},
+      {"key": "field_why_uae_slide_text", "label": "Текст", "name": "slide_text", "type": "wysiwyg", "tabs": "all", "toolbar": "basic", "media_upload": false, "delay": 0}
+      ]
+    }
+  ],
+  "location": [[{"param": "block", "operator": "==", "value": "acf/why-uae"}]],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "",
+  "show_in_rest": false,
+  "modified": 1755021000
+}

@@ -1,7 +1,7 @@
 services:
   mysql:
     image: mysql:5.7          
-    container_name: get-crypto-mysql
+    container_name: np-mysql
     restart: always
     environment:
       MYSQL_ROOT_PASSWORD: 5b7de276202ead84
@@ -14,8 +14,17 @@ services:
       - traefik_net
   wordpress:
     image: wordpress:latest
-    container_name: get-crypto
+    container_name: np
     restart: always
+    command: >
+      sh -c "
+      chown -R www-data:www-data /var/www/html/wp-content &&
+      chmod -R 775 /var/www/html/wp-content &&
+      mkdir -p /var/www/html/wp-content/upgrade &&
+      chown www-data:www-data /var/www/html/wp-content/upgrade &&
+      chmod 775 /var/www/html/wp-content/upgrade &&
+      docker-entrypoint.sh apache2-foreground
+      "
     volumes:
       - ./wordpress:/var/www/html
     depends_on:
@@ -24,5 +33,5 @@ services:
       - traefik_net
 networks:
   traefik_net:
-    name: "traefik_traefik_net"  # или какое имя у вас реально в Docker
+    name: "traefik_net"  # или какое имя у вас реально в Docker
     external: true

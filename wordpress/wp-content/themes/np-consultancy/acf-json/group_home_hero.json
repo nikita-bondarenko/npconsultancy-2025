@@ -1,0 +1,79 @@
+{
+  "key": "group_home_hero",
+  "title": "Блок: Первый экран (Hero)",
+  "fields": [
+    {
+      "key": "field_hero_title_main",
+      "label": "Заголовок (основной)",
+      "name": "hero_title_main",
+      "type": "text",
+      "required": false,
+      "conditional_logic": false,
+      "wrapper": {"width": "", "class": "", "id": ""}
+    },
+    {
+      "key": "field_hero_title_accent",
+      "label": "Заголовок (акцент)",
+      "name": "hero_title_accent",
+      "type": "text",
+      "required": false,
+      "conditional_logic": false,
+      "wrapper": {"width": "", "class": "", "id": ""}
+    },
+    {
+      "key": "field_hero_text_main",
+      "label": "Текст (основной)",
+      "name": "hero_text_main",
+      "type": "text",
+      "required": false,
+      "conditional_logic": false,
+      "wrapper": {"width": "", "class": "", "id": ""}
+    },
+    {
+      "key": "field_hero_text_accent",
+      "label": "Текст (акцент)",
+      "name": "hero_text_accent",
+      "type": "text",
+      "required": false,
+      "conditional_logic": false,
+      "wrapper": {"width": "", "class": "", "id": ""}
+    },
+    {
+      "key": "field_hero_button_label",
+      "label": "Кнопка — текст",
+      "name": "hero_button_label",
+      "type": "text",
+      "required": false,
+      "conditional_logic": false,
+      "wrapper": {"width": "", "class": "", "id": ""}
+    },
+   
+    {
+      "key": "field_hero_image",
+      "label": "Изображение",
+      "name": "hero_image",
+      "type": "image",
+      "return_format": "url",
+      "preview_size": "medium",
+      "library": "all",
+      "required": false,
+      "conditional_logic": false,
+      "wrapper": {"width": "", "class": "", "id": ""}
+    }
+  ],
+  "location": [
+    [
+      {"param": "block", "operator": "==", "value": "acf/hero"}
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "",
+  "show_in_rest": false,
+  "modified": 1755018600
+}

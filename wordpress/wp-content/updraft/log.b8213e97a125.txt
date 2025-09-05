@@ -1,0 +1,253 @@
+0000.003 (0) Opened log file at time: Wed, 06 Aug 2025 07:43:24 +0000 on https://np-consultancy.preview.bondarenko-nikita.ru
+0000.081 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.2 WP: 6.8.2 PHP: 8.2.29 (apache2handler, Linux 6e8122dcf4b1 6.8.0-60-generic #63-Ubuntu SMP PREEMPT_DYNAMIC Tue Apr 15 19:04:15 UTC 2025 x86_64) MySQL: 5.7.44 (max packet size=4194304) WPLANG: ru_RU Server: Apache/2.4.62 (Debian) safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 5.3M | 6M) multisite: N openssl: OpenSSL 3.0.16 11 Feb 2025 mcrypt: N LANG: C WP Proxy: disabled ZipArchive::addFile: Y
+0000.103 (0) Free space on disk containing Updraft's temporary directory: 28182.5 MB
+0000.202 (0) Tasks: Backup files: 1 (schedule: daily) Backup DB:  (schedule: daily)
+0000.238 (0) Processed schedules. Combining jobs from identical schedules. Tasks now: Backup files: 1 Backup DB: 1
+0000.374 (0) Requesting semaphore lock (fd) (apparently via scheduler: last_scheduled_action_called_at=1754375025, seconds_ago=91179)
+0000.392 (0) Set semaphore last lock (fd) time to 2025-08-06 07:43:24
+0000.395 (0) Semaphore lock (fd) complete
+0000.440 (0) Backup run: resumption=0, nonce=b8213e97a125, file_nonce=b8213e97a125 begun at=1754466204 (0s ago), job type=backup
+0000.501 (0) Scheduling a resumption (1) after 300 seconds (1754466504) in case this run gets aborted
+0000.724 (0) Checking if we have a zip executable available
+0000.826 (0) Creation of backups of directories: beginning
+0000.839 (0) No backup of plugins: excluded by user's options
+0000.846 (0) No backup of themes: excluded by user's options
+0000.852 (0) No backup of uploads: excluded by user's options
+0000.858 (0) No backup of mu-plugins: excluded by user's options
+0000.861 (0) No backup of others: excluded by user's options
+0000.872 (0) Saving backup status to database (elements: 0)
+0000.913 (0) Beginning creation of database dump (WordPress DB)
+0000.981 (0) SQL compatibility mode is: NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION
+0001.400 (0) Table crypto_options: Total expected rows (via COUNT): 414
+0001.640 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0002.487 (0) Table crypto_options: Rows added in this batch (next record: 213092): 411 (uncompressed bytes in this segment=925103) in 1.21 seconds
+0002.638 (0) Table crypto_options: finishing file(s) (2, 249.7 KB)
+0003.422 (0) Table crypto_users: Total expected rows (via COUNT): 1
+0003.498 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0003.669 (0) Table crypto_users: Rows added in this batch (next record: 2): 1 (uncompressed bytes in this segment=1436) in 1.01 seconds
+0003.687 (0) Table crypto_users: finishing file(s) (2, 0.6 KB)
+0003.733 (0) Table crypto_usermeta: Total expected rows (via COUNT): 30
+0003.738 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0003.982 (0) Table crypto_usermeta: Rows added in this batch (next record: 94): 30 (uncompressed bytes in this segment=2810) in 0.27 seconds
+0005.341 (0) Table crypto_usermeta: finishing file(s) (2, 1.4 KB)
+0006.656 (0) Table crypto_actionscheduler_actions: Total expected rows (via COUNT): 9
+0006.738 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0007.289 (0) Table crypto_actionscheduler_actions: Rows added in this batch (next record: 15): 9 (uncompressed bytes in this segment=6044) in 1.00 seconds
+0008.279 (0) Table crypto_actionscheduler_actions: finishing file(s) (2, 1.2 KB)
+0008.482 (0) Table crypto_actionscheduler_claims: Total expected rows (via COUNT): 0
+0008.497 (0) Table crypto_actionscheduler_claims: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=648) in 0.03 seconds
+0008.507 (0) Table crypto_actionscheduler_claims: finishing file(s) (2, 0.4 KB)
+0008.535 (0) Table crypto_actionscheduler_groups: Total expected rows (via COUNT): 4
+0008.538 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0008.549 (0) Table crypto_actionscheduler_groups: Rows added in this batch (next record: 4): 4 (uncompressed bytes in this segment=781) in 0.02 seconds
+0008.592 (0) Table crypto_actionscheduler_groups: finishing file(s) (2, 0.4 KB)
+0008.678 (0) Table crypto_actionscheduler_logs: Total expected rows (via COUNT): 25
+0008.718 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0008.751 (0) Table crypto_actionscheduler_logs: Rows added in this batch (next record: 41): 25 (uncompressed bytes in this segment=3100) in 0.09 seconds
+0008.765 (0) Table crypto_actionscheduler_logs: finishing file(s) (2, 0.8 KB)
+0008.807 (0) Table crypto_commentmeta: Total expected rows (via COUNT): 0
+0008.830 (0) Table crypto_commentmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=709) in 0.04 seconds
+0008.847 (0) Table crypto_commentmeta: finishing file(s) (2, 0.4 KB)
+0008.888 (0) Table crypto_comments: Total expected rows (via COUNT): 0
+0008.914 (0) Table crypto_comments: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1729) in 0.03 seconds
+0008.932 (0) Table crypto_comments: finishing file(s) (2, 0.5 KB)
+0009.082 (0) Table crypto_links: Total expected rows (via COUNT): 0
+0009.220 (0) Table crypto_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1334) in 0.25 seconds
+0009.376 (0) Table crypto_links: finishing file(s) (2, 0.5 KB)
+0009.807 (0) Table crypto_postmeta: Total expected rows (approximate): 4071
+0011.624 (0) Table crypto_postmeta: Rows added in this batch (next record: 5151): 4182 (uncompressed bytes in this segment=542499) in 2.11 seconds
+0012.823 (0) Table crypto_postmeta: finishing file(s) (2, 75.5 KB)
+0017.166 (0) Table crypto_posts: Total expected rows (via COUNT): 383
+0017.512 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0018.060 (0) Table crypto_posts: Rows added in this batch (next record: 559): 383 (uncompressed bytes in this segment=2472088) in 4.01 seconds
+0018.830 (0) Table crypto_posts: finishing file(s) (2, 220.9 KB)
+0021.553 (0) Table crypto_term_relationships: Total expected rows (approximate): 106
+0022.160 (0) Table crypto_term_relationships: Rows added in this batch (next record: 100000): 106 (uncompressed bytes in this segment=2224) in 0.76 seconds
+0022.988 (0) Table crypto_term_relationships: finishing file(s) (2, 0.7 KB)
+0023.940 (0) Table crypto_term_taxonomy: Total expected rows (via COUNT): 19
+0024.139 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0024.648 (0) Table crypto_term_taxonomy: Rows added in this batch (next record: 22): 19 (uncompressed bytes in this segment=1553) in 1.21 seconds
+0025.591 (0) Table crypto_term_taxonomy: finishing file(s) (2, 0.6 KB)
+0028.509 (0) Table crypto_termmeta: Total expected rows (via COUNT): 14
+0028.587 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0030.139 (0) Table crypto_termmeta: Rows added in this batch (next record: 14): 14 (uncompressed bytes in this segment=1242) in 3.58 seconds
+0030.912 (0) Table crypto_termmeta: finishing file(s) (2, 0.5 KB)
+0032.010 (0) Table crypto_terms: Total expected rows (via COUNT): 19
+0032.077 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0032.408 (0) Table crypto_terms: Rows added in this batch (next record: 22): 19 (uncompressed bytes in this segment=1859) in 0.90 seconds
+0032.641 (0) Table crypto_terms: finishing file(s) (2, 0.9 KB)
+0033.774 (0) Table crypto_duplicator_packages: Total expected rows (via COUNT): 0
+0034.607 (0) Table crypto_duplicator_packages: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=855) in 1.47 seconds
+0034.904 (0) Table crypto_duplicator_packages: finishing file(s) (2, 0.4 KB)
+0036.095 (0) Table crypto_itsec_bans: Total expected rows (via COUNT): 0
+0036.290 (0) Table crypto_itsec_bans: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=900) in 0.86 seconds
+0036.406 (0) Table crypto_itsec_bans: finishing file(s) (2, 0.4 KB)
+0036.795 (0) Table crypto_itsec_dashboard_events: Total expected rows (via COUNT): 0
+0036.902 (0) Table crypto_itsec_dashboard_events: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=840) in 0.25 seconds
+0037.231 (0) Table crypto_itsec_dashboard_events: finishing file(s) (2, 0.4 KB)
+0038.779 (0) Table crypto_itsec_dashboard_lockouts: Total expected rows (via COUNT): 0
+0039.187 (0) Table crypto_itsec_dashboard_lockouts: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=687) in 1.17 seconds
+0039.847 (0) Table crypto_itsec_dashboard_lockouts: finishing file(s) (2, 0.4 KB)
+0040.818 (0) Table crypto_itsec_distributed_storage: Total expected rows (via COUNT): 0
+0040.931 (0) Table crypto_itsec_distributed_storage: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=939) in 0.44 seconds
+0041.441 (0) Table crypto_itsec_distributed_storage: finishing file(s) (2, 0.4 KB)
+0041.708 (0) Table crypto_itsec_fingerprints: Total expected rows (via COUNT): 0
+0042.064 (0) Table crypto_itsec_fingerprints: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1247) in 0.49 seconds
+0042.387 (0) Table crypto_itsec_fingerprints: finishing file(s) (2, 0.5 KB)
+0042.883 (0) Table crypto_itsec_firewall_rules: Total expected rows (via COUNT): 0
+0043.018 (0) Table crypto_itsec_firewall_rules: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1014) in 0.32 seconds
+0043.144 (0) Table crypto_itsec_firewall_rules: finishing file(s) (2, 0.4 KB)
+0043.463 (0) Table crypto_itsec_geolocation_cache: Total expected rows (via COUNT): 0
+0043.629 (0) Table crypto_itsec_geolocation_cache: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1025) in 0.26 seconds
+0043.888 (0) Table crypto_itsec_geolocation_cache: finishing file(s) (2, 0.4 KB)
+0045.878 (0) Table crypto_itsec_lockouts: Total expected rows (via COUNT): 0
+0046.524 (0) Table crypto_itsec_lockouts: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1233) in 0.98 seconds
+0047.323 (0) Table crypto_itsec_lockouts: finishing file(s) (2, 0.5 KB)
+0049.056 (0) Table crypto_itsec_logs: Total expected rows (via COUNT): 31
+0049.228 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0049.854 (0) Table crypto_itsec_logs: Rows added in this batch (next record: 31): 31 (uncompressed bytes in this segment=139569) in 1.28 seconds
+0051.110 (0) Table crypto_itsec_logs: finishing file(s) (2, 19.8 KB)
+0053.424 (0) Table crypto_itsec_mutexes: Total expected rows (via COUNT): 0
+0053.898 (0) Table crypto_itsec_mutexes: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=624) in 1.68 seconds
+0054.390 (0) Table crypto_itsec_mutexes: finishing file(s) (2, 0.4 KB)
+0055.049 (0) Table crypto_itsec_opaque_tokens: Total expected rows (approximate): 4
+0056.143 (0) Table crypto_itsec_opaque_tokens: Rows added in this batch (next record: 1000): 4 (uncompressed bytes in this segment=1903) in 1.40 seconds
+0057.258 (0) Table crypto_itsec_opaque_tokens: finishing file(s) (2, 1 KB)
+0057.862 (0) Table crypto_itsec_temp: Total expected rows (via COUNT): 0
+0057.994 (0) Table crypto_itsec_temp: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=927) in 0.21 seconds
+0058.124 (0) Table crypto_itsec_temp: finishing file(s) (2, 0.4 KB)
+0058.388 (0) Table crypto_itsec_user_groups: Total expected rows (approximate): 5
+0058.436 (0) Table crypto_itsec_user_groups: Rows added in this batch (next record: 1000): 5 (uncompressed bytes in this segment=1465) in 0.20 seconds
+0058.563 (0) Table crypto_itsec_user_groups: finishing file(s) (2, 0.7 KB)
+0058.693 (0) Table crypto_itsec_vulnerabilities: Total expected rows (approximate): 0
+0058.706 (0) Table crypto_itsec_vulnerabilities: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=1066) in 0.01 seconds
+0058.720 (0) Table crypto_itsec_vulnerabilities: finishing file(s) (2, 0.4 KB)
+0058.772 (0) Table crypto_rank_math_internal_links: Total expected rows (via COUNT): 31
+0058.803 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0058.884 (0) Table crypto_rank_math_internal_links: Rows added in this batch (next record: 337): 31 (uncompressed bytes in this segment=3713) in 0.13 seconds
+0058.985 (0) Table crypto_rank_math_internal_links: finishing file(s) (2, 1 KB)
+0059.055 (0) Table crypto_rank_math_internal_meta: Total expected rows (via COUNT): 24
+0059.069 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0059.087 (0) Table crypto_rank_math_internal_meta: Rows added in this batch (next record: 509): 24 (uncompressed bytes in this segment=1182) in 0.04 seconds
+0059.106 (0) Table crypto_rank_math_internal_meta: finishing file(s) (2, 0.5 KB)
+0059.128 (0) Table crypto_telegram_notifications_log: Total expected rows (via COUNT): 2
+0059.137 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0059.151 (0) Table crypto_telegram_notifications_log: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=2122) in 0.03 seconds
+0059.168 (0) Table crypto_telegram_notifications_log: finishing file(s) (2, 0.9 KB)
+0061.591 (0) Table crypto_wpforms_logs: Total expected rows (via COUNT): 0
+0061.894 (0) Table crypto_wpforms_logs: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=776) in 1.57 seconds
+0064.798 (0) Table crypto_wpforms_logs: finishing file(s) (2, 0.4 KB)
+0066.398 (0) Table crypto_wpforms_payment_meta: Total expected rows (via COUNT): 0
+0066.450 (0) Table crypto_wpforms_payment_meta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=763) in 0.53 seconds
+0066.475 (0) Table crypto_wpforms_payment_meta: finishing file(s) (2, 0.4 KB)
+0066.535 (0) Table crypto_wpforms_payments: Total expected rows (via COUNT): 0
+0066.563 (0) Table crypto_wpforms_payments: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1994) in 0.04 seconds
+0066.577 (0) Table crypto_wpforms_payments: finishing file(s) (2, 0.6 KB)
+0066.678 (0) Table crypto_wpforms_tasks_meta: Total expected rows (via COUNT): 3
+0066.715 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0066.887 (0) Table crypto_wpforms_tasks_meta: Rows added in this batch (next record: 4): 3 (uncompressed bytes in this segment=909) in 0.27 seconds
+0067.281 (0) Table crypto_wpforms_tasks_meta: finishing file(s) (2, 0.5 KB)
+0069.172 (0) Table crypto_wpmailsmtp_debug_events: Total expected rows (via COUNT): 2
+0069.295 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0069.747 (0) Table crypto_wpmailsmtp_debug_events: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=1793) in 2.28 seconds
+0070.141 (0) Table crypto_wpmailsmtp_debug_events: finishing file(s) (2, 0.7 KB)
+0070.857 (0) Table crypto_wpmailsmtp_tasks_meta: Total expected rows (via COUNT): 1
+0070.983 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0072.447 (0) Table crypto_wpmailsmtp_tasks_meta: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=794) in 1.92 seconds
+0073.697 (0) Table crypto_wpmailsmtp_tasks_meta: finishing file(s) (2, 0.4 KB)
+0073.758 (0) PHP event: code E_WARNING: filemtime(): stat failed for /var/www/html/wp-content/updraft/backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db.gz (line 1923, wp-content/plugins/updraftplus/backup.php)
+0074.019 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_options.table.tmpr213093.gz (1/40/fopen): adding to final database dump
+0074.077 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_options.table.gz (2/40/fopen): adding to final database dump
+0074.117 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_users.table.tmpr3.gz (3/40/fopen): adding to final database dump
+0074.159 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_users.table.gz (4/40/fopen): adding to final database dump
+0074.228 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_usermeta.table.tmpr95.gz (5/40/fopen): adding to final database dump
+0074.277 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_usermeta.table.gz (6/40/fopen): adding to final database dump
+0074.397 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_actionscheduler_actions.table.tmpr16.gz (7/40/fopen): adding to final database dump
+0074.505 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_actionscheduler_actions.table.gz (8/40/fopen): adding to final database dump
+0074.660 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_actionscheduler_claims.table.tmpr0.gz (9/40/fopen): adding to final database dump
+0074.843 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_actionscheduler_claims.table.gz (10/40/fopen): adding to final database dump
+0074.997 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_actionscheduler_groups.table.tmpr5.gz (11/40/fopen): adding to final database dump
+0076.458 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_actionscheduler_groups.table.gz (12/40/fopen): adding to final database dump
+0076.778 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_actionscheduler_logs.table.tmpr42.gz (13/40/fopen): adding to final database dump
+0076.841 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_actionscheduler_logs.table.gz (14/40/fopen): adding to final database dump
+0076.990 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_commentmeta.table.tmpr0.gz (15/40/fopen): adding to final database dump
+0077.079 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_commentmeta.table.gz (16/40/fopen): adding to final database dump
+0077.231 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_comments.table.tmpr0.gz (17/40/fopen): adding to final database dump
+0077.300 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_comments.table.gz (18/40/fopen): adding to final database dump
+0077.394 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_links.table.tmpr0.gz (19/40/fopen): adding to final database dump
+0077.470 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_links.table.gz (20/40/fopen): adding to final database dump
+0077.544 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_postmeta.table.tmpr5152.gz (21/40/fopen): adding to final database dump
+0077.685 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_postmeta.table.gz (22/40/fopen): adding to final database dump
+0077.743 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_posts.table.tmpr560.gz (23/40/fopen): adding to final database dump
+0077.809 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_posts.table.gz (24/40/fopen): adding to final database dump
+0077.937 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_term_relationships.table.tmpr100001.gz (25/40/fopen): adding to final database dump
+0078.119 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_term_relationships.table.gz (26/40/fopen): adding to final database dump
+0078.255 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_term_taxonomy.table.tmpr23.gz (27/40/fopen): adding to final database dump
+0078.350 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_term_taxonomy.table.gz (28/40/fopen): adding to final database dump
+0078.441 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_termmeta.table.tmpr15.gz (29/40/fopen): adding to final database dump
+0078.496 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_termmeta.table.gz (30/40/fopen): adding to final database dump
+0078.532 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_terms.table.tmpr23.gz (31/40/fopen): adding to final database dump
+0078.610 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_terms.table.gz (32/40/fopen): adding to final database dump
+0078.649 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_duplicator_packages.table.tmpr0.gz (33/40/fopen): adding to final database dump
+0078.715 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_duplicator_packages.table.gz (34/40/fopen): adding to final database dump
+0078.751 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_bans.table.tmpr0.gz (35/40/fopen): adding to final database dump
+0078.760 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_bans.table.gz (36/40/fopen): adding to final database dump
+0078.763 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_dashboard_events.table.tmpr0.gz (37/40/fopen): adding to final database dump
+0078.764 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_dashboard_events.table.gz (38/40/fopen): adding to final database dump
+0078.767 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_dashboard_lockouts.table.tmpr0.gz (39/40/fopen): adding to final database dump
+0078.768 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_dashboard_lockouts.table.gz (40/40/fopen): adding to final database dump
+0078.769 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_distributed_storage.table.tmpr0.gz (41/40/fopen): adding to final database dump
+0078.771 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_distributed_storage.table.gz (42/40/fopen): adding to final database dump
+0078.773 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_fingerprints.table.tmpr0.gz (43/40/fopen): adding to final database dump
+0078.776 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_fingerprints.table.gz (44/40/fopen): adding to final database dump
+0078.778 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_firewall_rules.table.tmpr0.gz (45/40/fopen): adding to final database dump
+0078.781 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_firewall_rules.table.gz (46/40/fopen): adding to final database dump
+0078.782 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_geolocation_cache.table.tmpr0.gz (47/40/fopen): adding to final database dump
+0078.784 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_geolocation_cache.table.gz (48/40/fopen): adding to final database dump
+0078.785 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_lockouts.table.tmpr0.gz (49/40/fopen): adding to final database dump
+0078.787 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_lockouts.table.gz (50/40/fopen): adding to final database dump
+0078.790 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_logs.table.tmpr32.gz (51/40/fopen): adding to final database dump
+0078.794 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_logs.table.gz (52/40/fopen): adding to final database dump
+0078.796 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_mutexes.table.tmpr0.gz (53/40/fopen): adding to final database dump
+0078.798 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_mutexes.table.gz (54/40/fopen): adding to final database dump
+0078.800 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_opaque_tokens.table.tmpr1001.gz (55/40/fopen): adding to final database dump
+0078.802 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_opaque_tokens.table.gz (56/40/fopen): adding to final database dump
+0078.804 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_temp.table.tmpr0.gz (57/40/fopen): adding to final database dump
+0078.808 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_temp.table.gz (58/40/fopen): adding to final database dump
+0078.810 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_user_groups.table.tmpr1001.gz (59/40/fopen): adding to final database dump
+0078.812 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_user_groups.table.gz (60/40/fopen): adding to final database dump
+0078.815 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_vulnerabilities.table.tmpr1.gz (61/40/fopen): adding to final database dump
+0078.816 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_itsec_vulnerabilities.table.gz (62/40/fopen): adding to final database dump
+0078.818 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_rank_math_internal_links.table.tmpr338.gz (63/40/fopen): adding to final database dump
+0078.821 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_rank_math_internal_links.table.gz (64/40/fopen): adding to final database dump
+0078.822 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_rank_math_internal_meta.table.tmpr510.gz (65/40/fopen): adding to final database dump
+0078.828 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_rank_math_internal_meta.table.gz (66/40/fopen): adding to final database dump
+0078.830 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_telegram_notifications_log.table.tmpr3.gz (67/40/fopen): adding to final database dump
+0078.831 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_telegram_notifications_log.table.gz (68/40/fopen): adding to final database dump
+0078.834 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_wpforms_logs.table.tmpr0.gz (69/40/fopen): adding to final database dump
+0078.837 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_wpforms_logs.table.gz (70/40/fopen): adding to final database dump
+0078.839 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_wpforms_payment_meta.table.tmpr0.gz (71/40/fopen): adding to final database dump
+0078.840 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_wpforms_payment_meta.table.gz (72/40/fopen): adding to final database dump
+0078.842 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_wpforms_payments.table.tmpr0.gz (73/40/fopen): adding to final database dump
+0078.845 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_wpforms_payments.table.gz (74/40/fopen): adding to final database dump
+0078.847 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_wpforms_tasks_meta.table.tmpr5.gz (75/40/fopen): adding to final database dump
+0078.850 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_wpforms_tasks_meta.table.gz (76/40/fopen): adding to final database dump
+0078.852 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_wpmailsmtp_debug_events.table.tmpr3.gz (77/40/fopen): adding to final database dump
+0078.856 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_wpmailsmtp_debug_events.table.gz (78/40/fopen): adding to final database dump
+0078.858 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_wpmailsmtp_tasks_meta.table.tmpr2.gz (79/40/fopen): adding to final database dump
+0078.865 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db-table-crypto_wpmailsmtp_tasks_meta.table.gz (80/40/fopen): adding to final database dump
+0079.253 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db.gz: finished writing out complete database file (586.7 KB)
+0079.443 (0) Total database tables backed up: 40 (backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db.gz, size: 600950, sha1: 979bbb9d69278e59d3d1b70cc4dd629f52d8490f, sha256: 70fa111fb8850ad79bcc9e9df20d8fc4c3c12e7b7b0fff3822410b2a9cae0298)
+0080.809 (0) backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db.gz: db: This file has not yet been successfully uploaded: will queue
+0080.917 (0) Saving backup history. Total backup size: 586.9 KB
+0081.493 (0) Requesting upload of the files that have not yet been successfully uploaded (1)
+0081.791 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0081.938 (0) No remote despatch: user chose no remote backup service
+0082.041 (0) Recording as successfully uploaded: backup_2025-08-06-1043_NP_Consultancy_b8213e97a125-db.gz
+0082.187 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0082.279 (0) Resume backup (b8213e97a125, 0): finish run
+0082.429 (0) Decremented the semaphore (fd) by 1
+0082.527 (0) Semaphore (fd) unlocked
+0082.573 (0) There were no errors in the uploads, so the 'resume' event (1) is being unscheduled
+0082.766 (0) No email will/can be sent - the user has not configured an email address.
+0082.822 (0) The backup succeeded and is now complete

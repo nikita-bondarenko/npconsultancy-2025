@@ -1,0 +1,96 @@
+{
+  "key": "group_home_faq",
+  "title": "Блок: Вопросы и ответы (FAQ)",
+  "fields": [
+    {
+      "key": "field_faq_title",
+      "label": "Заголовок",
+      "name": "faq_title",
+      "type": "text",
+      "instructions": "",
+      "required": false,
+      "conditional_logic": false,
+      "wrapper": {"width": "", "class": "", "id": ""},
+      "default_value": "",
+      "maxlength": "",
+      "placeholder": "Вопросы и ответы"
+    },
+    {
+      "key": "field_faq_columns",
+      "label": "Колонки",
+      "name": "faq_columns",
+      "type": "repeater",
+      "instructions": "Секции-колонки со списком вопросов",
+      "required": false,
+      "conditional_logic": false,
+      "wrapper": {"width": "", "class": "", "id": ""},
+      "collapsed": "",
+      "min": 0,
+      "max": 0,
+      "layout": "row",
+      "button_label": "Добавить колонку",
+      "sub_fields": [
+        {
+          "key": "field_faq_items",
+          "label": "Вопросы",
+          "name": "faq_items",
+          "type": "repeater",
+          "instructions": "",
+          "required": false,
+          "conditional_logic": false,
+          "wrapper": {"width": "", "class": "", "id": ""},
+          "collapsed": "",
+          "min": 0,
+          "max": 0,
+          "layout": "row",
+          "button_label": "Добавить вопрос",
+          "sub_fields": [
+            {
+              "key": "field_faq_question",
+              "label": "Вопрос",
+              "name": "question",
+              "type": "text",
+              "instructions": "",
+              "required": false,
+              "conditional_logic": false,
+              "wrapper": {"width": "", "class": "", "id": ""},
+              "default_value": "",
+              "maxlength": "",
+              "placeholder": "Текст вопроса"
+            },
+            {
+              "key": "field_faq_answer",
+              "label": "Ответ",
+              "name": "answer",
+              "type": "wysiwyg",
+              "instructions": "",
+              "required": false,
+              "conditional_logic": false,
+              "wrapper": {"width": "", "class": "", "id": ""},
+              "default_value": "",
+              "tabs": "all",
+              "toolbar": "basic",
+              "media_upload": false,
+              "delay": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {"param": "block", "operator": "==", "value": "acf/faq"}
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "",
+  "show_in_rest": false,
+  "modified": 1755017400
+}

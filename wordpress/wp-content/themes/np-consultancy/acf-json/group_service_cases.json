@@ -1,0 +1,63 @@
+{
+  "key": "group_service_cases",
+  "title": "Услуга: Кейсы",
+  "fields": [
+    {
+      "key": "field_cases_title",
+      "label": "Заголовок",
+      "name": "cases_title",
+      "type": "text",
+      "default_value": "Наши кейсы"
+    },
+    {
+      "key": "field_cases_items",
+      "label": "Кейсы",
+      "name": "cases_items",
+      "type": "repeater",
+      "layout": "row",
+      "button_label": "+ Добавить кейс",
+      "sub_fields": [
+        {
+          "key": "field_case_preview",
+          "label": "Краткий текст",
+          "name": "case_preview",
+          "type": "wysiwyg",
+          "media_upload": 0,
+          "tabs": "text"
+        },
+        {
+          "key": "field_case_full",
+          "label": "Полный текст",
+          "name": "case_full",
+          "type": "wysiwyg",
+          "media_upload": 0
+        },
+        {
+          "key": "field_case_button_label",
+          "label": "Кнопка — текст",
+          "name": "case_button_label",
+          "type": "text",
+          "default_value": "Читать все"
+        }
+      
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "block",
+        "operator": "==",
+        "value": "acf/cases"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "active": true,
+  "description": "",
+  "show_in_rest": 0
+}

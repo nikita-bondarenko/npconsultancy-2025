@@ -1,0 +1,63 @@
+{
+  "key": "group_service_steps",
+  "title": "Услуга: Этапы",
+  "fields": [
+    {
+      "key": "field_steps_title",
+      "label": "Заголовок",
+      "name": "steps_title",
+      "type": "text",
+      "default_value": "Этапы работы"
+    },
+    {
+      "key": "field_steps_heading_label",
+      "label": "Подпись возле номера",
+      "name": "steps_heading_label",
+      "type": "text",
+      "default_value": "Этап"
+    },
+    {
+      "key": "field_steps_background_image",
+      "label": "Фон — изображение",
+      "name": "steps_background_image",
+      "type": "image",
+      "return_format": "url",
+      "preview_size": "medium",
+      "library": "all"
+    },
+    {
+      "key": "field_steps_items",
+      "label": "Этапы",
+      "name": "steps_items",
+      "type": "repeater",
+      "layout": "row",
+      "button_label": "+ Добавить этап",
+      "sub_fields": [
+        {
+          "key": "field_step_text",
+          "label": "Текст",
+          "name": "step_text",
+          "type": "wysiwyg",
+          "media_upload": 0
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "block",
+        "operator": "==",
+        "value": "acf/steps"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "active": true,
+  "description": "",
+  "show_in_rest": 0
+}

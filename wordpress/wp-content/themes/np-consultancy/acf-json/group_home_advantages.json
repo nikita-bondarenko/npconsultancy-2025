@@ -1,0 +1,104 @@
+{
+  "key": "group_home_advantages",
+  "title": "Блок: Преимущества",
+  "fields": [
+    {
+      "key": "field_advantages_title",
+      "label": "Заголовок",
+      "name": "advantages_title",
+      "type": "text",
+      "instructions": "",
+      "required": false,
+      "conditional_logic": false,
+      "wrapper": {"width": "", "class": "", "id": ""},
+      "default_value": "",
+      "maxlength": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": ""
+    },
+    {
+      "key": "field_advantages_lists",
+      "label": "Столбцы",
+      "name": "advantages_lists",
+      "type": "repeater",
+      "instructions": "",
+      "required": false,
+      "conditional_logic": false,
+      "wrapper": {"width": "", "class": "", "id": ""},
+      "collapsed": "",
+      "min": 0,
+      "max": 0,
+      "layout": "row",
+      "button_label": "Добавить столбец (должно быть 2)",
+      "sub_fields": [
+        {
+          "key": "field_advantages_items",
+          "label": "Столбец",
+          "name": "advantages_items",
+          "type": "repeater",
+          "instructions": "",
+          "required": false,
+          "conditional_logic": false,
+          "wrapper": {"width": "", "class": "", "id": ""},
+          "collapsed": "",
+          "min": 0,
+          "max": 0,
+          "layout": "row",
+          "button_label": "Добавить элемент",
+          "sub_fields": [
+            {
+              "key": "field_advantages_item_image",
+              "label": "Изображение (фон)",
+              "name": "image",
+              "type": "image",
+              "return_format": "url",
+              "preview_size": "medium",
+              "library": "all",
+              "min_width": 0,
+              "min_height": 0,
+              "min_size": 0,
+              "max_width": 0,
+              "max_height": 0,
+              "max_size": 0,
+              "mime_types": ""
+            },
+            {
+              "key": "field_advantages_item_title",
+              "label": "Заголовок пункта",
+              "name": "title",
+              "type": "text",
+              "default_value": "",
+              "maxlength": "",
+              "placeholder": ""
+            },
+            {
+              "key": "field_advantages_item_text",
+              "label": "Текст",
+              "name": "text",
+              "type": "textarea",
+              "default_value": "",
+              "rows": 3,
+              "placeholder": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {"param": "block", "operator": "==", "value": "acf/advantages"}
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "",
+  "show_in_rest": false,
+  "modified": 1755012000
+}

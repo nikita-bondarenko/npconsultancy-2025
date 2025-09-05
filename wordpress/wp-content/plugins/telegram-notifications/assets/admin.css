@@ -1,0 +1,209 @@
+/* Telegram Notifications Admin Styles */
+
+.telegram-test-section {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.telegram-test-section h3 {
+    margin-top: 0;
+    color: #23282d;
+}
+
+.telegram-logs-section {
+    margin-top: 30px;
+}
+
+.telegram-logs-section h3 {
+    color: #23282d;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+#test-result, #chat-check-result {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+#test-result.notice-success, #chat-check-result.notice-success {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+}
+
+#test-result.notice-error, #chat-check-result.notice-error {
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+}
+
+#chat-check-result.notice-info {
+    background-color: #d1ecf1;
+    border-color: #b8daff;
+    color: #0c5460;
+}
+
+.status-success {
+    color: #007cba;
+    font-weight: bold;
+}
+
+.status-error {
+    color: #dc3232;
+    font-weight: bold;
+}
+
+.button-primary-highlighted {
+    background: #00a32a !important;
+    border-color: #00a32a !important;
+    animation: highlight-button 0.5s ease-in-out;
+}
+
+@keyframes highlight-button {
+    0% { background: #0073aa; }
+    50% { background: #00a32a; }
+    100% { background: #00a32a; }
+}
+
+/* Стили для полей настроек */
+.form-table th {
+    width: 200px;
+}
+
+.form-table td textarea {
+    width: 100%;
+    max-width: 400px;
+}
+
+.form-table td input[type="text"] {
+    width: 100%;
+    max-width: 400px;
+}
+
+.form-table .description {
+    font-style: italic;
+    color: #666;
+    margin-top: 5px;
+}
+
+/* Таблица логов */
+.telegram-logs-section .wp-list-table {
+    margin-top: 10px;
+}
+
+.telegram-logs-section .wp-list-table th,
+.telegram-logs-section .wp-list-table td {
+    padding: 8px 10px;
+}
+
+.telegram-logs-section .wp-list-table th:first-child,
+.telegram-logs-section .wp-list-table td:first-child {
+    width: 150px;
+}
+
+.telegram-logs-section .wp-list-table th:nth-child(2),
+.telegram-logs-section .wp-list-table td:nth-child(2) {
+    width: 100px;
+}
+
+.telegram-logs-section .wp-list-table th:nth-child(3),
+.telegram-logs-section .wp-list-table td:nth-child(3) {
+    width: 80px;
+}
+
+/* Индикаторы статуса */
+.status-indicator {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.status-indicator.success {
+    background-color: #46b450;
+}
+
+.status-indicator.error {
+    background-color: #dc3232;
+}
+
+/* Подсказки */
+.telegram-help {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.telegram-help h4 {
+    margin-top: 0;
+    color: #0073aa;
+}
+
+.telegram-help ul {
+    margin: 10px 0;
+    padding-left: 20px;
+}
+
+.telegram-help li {
+    margin-bottom: 5px;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .form-table th,
+    .form-table td {
+        display: block;
+        width: 100% !important;
+    }
+    
+    .form-table th {
+        padding-bottom: 5px;
+    }
+    
+    .form-table td {
+        padding-top: 0;
+    }
+    
+    .telegram-logs-section .wp-list-table,
+    .telegram-logs-section .wp-list-table tbody,
+    .telegram-logs-section .wp-list-table th,
+    .telegram-logs-section .wp-list-table td,
+    .telegram-logs-section .wp-list-table tr {
+        display: block;
+    }
+    
+    .telegram-logs-section .wp-list-table thead tr {
+        position: absolute;
+        top: -9999px;
+        left: -9999px;
+    }
+    
+    .telegram-logs-section .wp-list-table tr {
+        border: 1px solid #ccc;
+        margin-bottom: 10px;
+        padding: 10px;
+    }
+    
+    .telegram-logs-section .wp-list-table td {
+        border: none;
+        position: relative;
+        padding-left: 50% !important;
+    }
+    
+    .telegram-logs-section .wp-list-table td:before {
+        content: attr(data-label);
+        position: absolute;
+        left: 6px;
+        width: 45%;
+        padding-right: 10px;
+        white-space: nowrap;
+        font-weight: bold;
+    }
+}

@@ -1,0 +1,86 @@
+{
+  "key": "group_layout_header",
+  "title": "Блок: Шапка (Header)",
+  "fields": [
+    {
+      "key": "field_translation_ready",
+      "label": "Перевод страницы готов",
+      "name": "translation_ready",
+      "type": "true_false",
+      "ui": 1,
+      "default_value": 1
+    },
+    {
+      "key": "field_header_logo",
+      "label": "Логотип",
+      "name": "header_logo",
+      "type": "image",
+      "return_format": "url",
+      "preview_size": "medium",
+      "library": "all"
+    },
+
+    {
+      "key": "field_header_menu",
+      "label": "Меню в шапке",
+      "name": "header_menu",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "+ Добавить пункт",
+      "sub_fields": [
+        {
+          "key": "field_header_menu_label",
+          "label": "Текст",
+          "name": "menu_label",
+          "type": "text"
+        },
+        {
+          "key": "field_header_menu_url",
+          "label": "Ссылка/якорь",
+          "name": "menu_url",
+          "type": "text",
+          "instructions": "Можно указывать якорь (например, #services)."
+        },
+        {
+          "key": "field_header_menu_onclick",
+          "label": "Onclick",
+          "name": "menu_onclick",
+          "type": "text",
+          "instructions": "Опционально: JS-обработчик для счётчиков (ym(...))"
+        }
+      ]
+    },
+    {
+      "key": "field_header_button_label",
+      "label": "Кнопка — текст",
+      "name": "header_button_label",
+      "type": "text",
+      "default_value": "Бесплатная консультация"
+    },
+ 
+    {
+      "key": "field_header_button_onclick",
+      "label": "Кнопка — onclick",
+      "name": "header_button_onclick",
+      "type": "text",
+      "default_value": "ym(102231592,'reachGoal','telegram_click')"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "block",
+        "operator": "==",
+        "value": "acf/header"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "active": true,
+  "description": "",
+  "show_in_rest": 0
+}

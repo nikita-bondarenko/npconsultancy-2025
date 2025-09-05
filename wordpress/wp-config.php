@@ -39,9 +39,9 @@ define( 'DB_CHARSET', 'utf8mb4' );
 
 /** The database collate type. Don't change this if in doubt. */
 define( 'DB_COLLATE', '' );
-define('WP_HOME', 'https://get-crypto-preview.b-art-it.ru');
-define('WP_SITEURL', 'https://get-crypto-preview.b-art-it.ru');
-define('FORCE_SSL_ADMIN', true);
+define( 'WP_HOME', 'https://np-consultancy.preview.bondarenko-nikita.ru' );
+define( 'WP_SITEURL', 'https://np-consultancy.preview.bondarenko-nikita.ru' );
+define( 'FORCE_SSL_ADMIN', false );
 if (
     isset($_SERVER['HTTP_X_FORWARDED_PROTO']) &&
     $_SERVER['HTTP_X_FORWARDED_PROTO'] === 'https'
@@ -100,14 +100,24 @@ define( 'WP_DEBUG', false );
 
 /* Add any custom values between this line and the "stop editing" line. */
 
+// Временно для отладки ACF блоков
+define( 'WP_REDIS_DISABLED', true );
+define( 'SCRIPT_DEBUG', true );
+
 
 
 /* That's all, stop editing! Happy publishing. */
 
 /** Absolute path to the WordPress directory. */
 if ( ! defined( 'ABSPATH' ) ) {
-	define( 'ABSPATH', dirname(__FILE__) . '/' );
+	define( 'ABSPATH', __DIR__ . '/' );
 }
 
 /** Sets up WordPress vars and included files. */
 require_once ABSPATH . 'wp-settings.php';
+
+function add_font_mime_types($mimes) {
+  $mimes['woff2'] = 'font/woff2';
+  return $mimes;
+}
+add_filter('upload_mimes', 'add_font_mime_types');

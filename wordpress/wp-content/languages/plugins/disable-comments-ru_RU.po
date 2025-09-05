@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - Disable Comments &#8211; Remove Comments &amp; Stop Spam [Multi-Site Support] - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2023-04-24 15:23:09+0000\n"
+"PO-Revision-Date: 2025-05-02 12:17:56+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -10,6 +10,10 @@ msgstr ""
 "X-Generator: GlotPress/4.0.1\n"
 "Language: ru\n"
 "Project-Id-Version: Plugins - Disable Comments &#8211; Remove Comments &amp; Stop Spam [Multi-Site Support] - Stable (latest release)\n"
+
+#: views/partials/_delete.php:24
+msgid "This action will permanently delete all comments and comment types from your Posts, Pages, and Custom Post Types. If you have WooCommerce installed, your order notes will also be deleted."
+msgstr "Это действие навсегда удалит все комментарии и типы комментариев из ваших записей, страниц и пользовательских типов записей. Если у вас установлен WooCommerce, ваши заметки о заказе также будут удалены."
 
 #: views/partials/_sites.php:40
 msgid "200"

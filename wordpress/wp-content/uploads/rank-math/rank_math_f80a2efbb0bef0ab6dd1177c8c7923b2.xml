@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="//np-consultancy.preview.bondarenko-nikita.ru/main-sitemap.xsl"?>
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+	<url>
+		<loc>https://np-consultancy.preview.bondarenko-nikita.ru/</loc>
+		<lastmod>2025-08-04T11:56:36+00:00</lastmod>
+		<image:image>
+			<image:loc>https://np-consultancy.preview.bondarenko-nikita.ru/wp-content/themes/np-consultancy/assets/images/logo.svg?v=123</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://np-consultancy.preview.bondarenko-nikita.ru/wp-content/themes/np-consultancy/assets/images/logo.svg?v=123</image:loc>
+		</image:image>
+	</url>
+</urlset>

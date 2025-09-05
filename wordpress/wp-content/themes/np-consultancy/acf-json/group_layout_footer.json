@@ -1,0 +1,106 @@
+{
+  "key": "group_layout_footer",
+  "title": "Блок: Подвал (Footer)",
+  "fields": [
+    {
+      "key": "field_footer_logo",
+      "label": "Логотип (белый)",
+      "name": "footer_logo",
+      "type": "image",
+      "return_format": "url",
+      "preview_size": "medium",
+      "library": "all"
+    },
+    {
+      "key": "field_footer_menu",
+      "label": "Меню в подвале",
+      "name": "footer_menu",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "+ Добавить пункт",
+      "sub_fields": [
+        {
+          "key": "field_footer_menu_label",
+          "label": "Текст",
+          "name": "menu_label",
+          "type": "text"
+        },
+        {
+          "key": "field_footer_menu_url",
+          "label": "Ссылка",
+          "name": "menu_url",
+          "type": "url",
+          "instructions": "Можно указывать якорь (например, #services)."
+        },
+        {
+          "key": "field_footer_menu_onclick",
+          "label": "Onclick",
+          "name": "menu_onclick",
+          "type": "text",
+          "instructions": "Опционально: JS-обработчик для счётчиков (ym(...))"
+        }
+      ]
+    },
+    {
+      "key": "field_footer_terms",
+      "label": "Документы",
+      "name": "footer_terms",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "+ Добавить документ",
+      "sub_fields": [
+        {
+          "key": "field_footer_term_label",
+          "label": "Название",
+          "name": "term_label",
+          "type": "text"
+        },
+        {
+          "key": "field_footer_term_url",
+          "label": "Файл",
+          "name": "term_url",
+          "type": "file",
+          "return_format": "url"
+        }
+      ]
+    },
+    {
+      "key": "field_footer_creator_prefix",
+      "label": "Подпись перед ссылкой",
+      "name": "footer_creator_prefix",
+      "type": "text",
+      "default_value": "Дизайн и разработка — "
+    },
+    {
+      "key": "field_footer_creator_link_label",
+      "label": "Название студии",
+      "name": "footer_creator_link_label",
+      "type": "text",
+      "default_value": "B.ART"
+    },
+    {
+      "key": "field_footer_creator_link_url",
+      "label": "Ссылка на студию",
+      "name": "footer_creator_link_url",
+      "type": "url",
+      "default_value": "https://bart-group.com/"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "block",
+        "operator": "==",
+        "value": "acf/footer"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "active": true,
+  "description": "",
+  "show_in_rest": 0
+}

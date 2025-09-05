@@ -1,0 +1,59 @@
+{
+  "key": "group_home_offer",
+  "title": "Блок: Переход к форме 1 (Offer)",
+  "fields": [
+    {
+      "key": "field_offer_background_image",
+      "label": "Фоновое изображение",
+      "name": "offer_background_image",
+      "type": "image",
+      "return_format": "url",
+      "preview_size": "medium",
+      "library": "all"
+    },
+    {
+      "key": "field_offer_title",
+      "label": "Заголовок",
+      "name": "offer_title",
+      "type": "text"
+    },
+    {
+      "key": "field_offer_text",
+      "label": "Текст",
+      "name": "offer_text",
+      "type": "wysiwyg",
+      "tabs": "all",
+      "toolbar": "basic",
+      "media_upload": false,
+      "delay": 0
+    },
+    {
+      "key": "field_offer_button_label",
+      "label": "Кнопка — текст",
+      "name": "offer_button_label",
+      "type": "text"
+    },
+
+    {
+      "key": "field_offer_button_onclick",
+      "label": "Onclick (метрика)",
+      "name": "offer_button_onclick",
+      "type": "text"
+    }
+  ],
+  "location": [
+    [
+      {"param": "block", "operator": "==", "value": "acf/offer"}
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "",
+  "show_in_rest": false,
+  "modified": 1755019200
+}
